@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#e9edf3;color:#20242c;font:15px/1.7 Arial,'PingFang SC',sans-serif}
+a{color:#1459a6}
+.shell{width:min(920px,calc(100% - 20px));margin:18px auto;padding:28px;background:#f9fafc;border-radius:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;position:sticky;top:0;
+  z-index:10;background:#f9fafc}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 15px;background:#dce5f0;color:#25405f;
+  font:700 14px/1.2 inherit;cursor:pointer}
+.tab:hover{background:#cbdced}
+.tab[aria-selected="true"]{background:#1769e0;color:#fff;box-shadow:0 4px 12px rgba(23,105,224,.25)}
+.tab:focus-visible{outline:3px solid #80b7ff;outline-offset:2px}
+.js .tab-panel{display:none}
+.js .tab-panel.active{display:block}
+.panel-title{margin:20px 0 2px;border-left:5px solid var(--accent);padding-left:10px;font-size:21px}
+.item{border-top:1px solid #d9dee7;padding:18px 0}
+.score{display:inline-block;background:#dce9f8;color:#123f72;border-radius:12px;padding:1px 9px;margin-right:8px}
+.muted{color:#5e6877}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.6}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+@media (max-width:600px){.shell{width:100%;margin:0;padding:20px 15px;border-radius:0}.tabs{margin:0 -15px;padding:4px 15px 12px}}
+@media (prefers-color-scheme:dark){
+  body{background:#10141b;color:#edf1f7}.shell,.tabs{background:#1b212b}.muted{color:#b9c2cf}
+  .item{border-color:#394453}a{color:#8fc5ff}.tab{background:#263b53;color:#d9ebff}
+  .tab[aria-selected="true"]{background:#287dcc;color:#fff}.score{background:#263b53;color:#d9ebff}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+<h1 style="margin:0 0 4px;font-size:28px;line-height:1.3">每日简报</h1>
+<div class="muted" style="margin-bottom:20px">2026-12-05 11:37 · 最近24小时</div>
+<div class="tabs" role="tablist" aria-label="简报分类">
+
+  <button class="tab" type="button" role="tab" id="tab-highlights"
+    aria-controls="highlights" aria-selected="true"
+    tabindex="0" data-tab="highlights">今日重点 <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-politics"
+    aria-controls="politics" aria-selected="false"
+    tabindex="-1" data-tab="politics">时政·国际 <span aria-hidden="true">9</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-tech"
+    aria-controls="tech" aria-selected="false"
+    tabindex="-1" data-tab="tech">科技·AI <span aria-hidden="true">11</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-business"
+    aria-controls="business" aria-selected="false"
+    tabindex="-1" data-tab="business">财经·商业 <span aria-hidden="true">7</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-society"
+    aria-controls="society" aria-selected="false"
+    tabindex="-1" data-tab="society">社会·民生 <span aria-hidden="true">7</span></button>
+
+</div>
+
+<section id="highlights" class="tab-panel active" role="tabpanel"
+  aria-labelledby="tab-highlights" style="--accent:#ca8a04">
+<h2 class="panel-title">今日重点</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">沈海高速福建福鼎段隧道车辆起火事故已致26人死亡</h3>
+<p style="margin:5px 0 10px">沈海高速福建宁德福鼎段吉坑隧道内发生车辆起火事故，火情已扑灭。多家媒体报道称事故已造成26人死亡，死者多为烟熏致死；另有报道称现场发现26名被困人员，其中22人确认无生命体征、4人送医。</p>
+<div class="links">
+<span class="muted">来源：央视网、知乎</span>
+
+  <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVE1qeTZKZXFnQzV2NjItYWhJQjRNQ2cyZllQTUZYS09oeTlRTzZmVWM0UHFTbUVlS1RJZGVGMHlMbHY3d2g5WHAwRDNYMkhuYUlFT1MtT1dhbTNuaUhUekZhV2VaMFYyUHpzMjY3N25NLURkYVdKZA?oc=5" target="_blank" rel="noopener noreferrer">央视网网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2112483284211069254?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112483284211069254">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">黄仁勋在美接受国会听证质询，特朗普表态支持</h3>
+<p style="margin:5px 0 10px">美国众议院公布英伟达CEO黄仁勋闭门听证记录，显示其对部分公司关键细节不了解，并多次表示“不记得”“不知道”。特朗普随后公开为黄仁勋辩护，称未看到其证词中有犯罪行为。另有报道称黄仁勋在参议院银行委员会接受三小时公开质询。</p>
+<div class="links">
+<span class="muted">来源：CNBC、Reuters 等5个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzhPRjM0WXgza2VSdDVBQ3EzVlRScFFnT2l0QmtlS08xaWluYVlIODBTazQ4cTdDSnZvVU1zMGVGUldlWWkwZjZ4V0J3NkFpMHc2MXBpam5WZ1hhTTVuNFZiWDdvN1BGVnhUUGdiTWx1MjZsTjRuMEw1YnV6SS1XdFp5bFBiMnMyNE9r0gGQAUFVX3lxTE90Zl9sMGVrZ0puX1dSVFFPamIya0JCTHppYzR3SUFUQVpoby16QjQwVXhfckMwMXJmQjVBcGdqcmx6ZGdQUVVLdU1GYXZZRS1Fa2ZSQnRQT3VsTW42YXVfa2JjR2t4YUNSc21DanFsRkxFODk0MnFvVkZuZjVXNmdlUm5WUEZPYVFkaWVMTlZQNw?oc=5" target="_blank" rel="noopener noreferrer">CNBC网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPWVUtU2xHXzVsUVk1OTJ1X2xTUllwMFFGLXBUQWZ5bXkxMjVHa3U5Yk5RMlk4X2lhUVQ3NHhjakpHNEJKYVVvTTBUUVJMNzZ1T3RGd1NoRHI4RGhXV19UWEkyelJDU1pMVmZLUzR4SFpFUnZmZXRzZVNVYmxiVGpCLVpmcU1VZlNaQmhacmcyYVc2S3BnMGZlZXNvNjdqQQ?oc=5" target="_blank" rel="noopener noreferrer">CNN网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1E2TEFIWUpXMHY5dEYtX3VGd210UzVweFp1dE96UGVnOFNSa05RdWR5aWYwc3lHT0lNSEZZOGV3THYweS1XT3psNUlTWTlKalE1dUU1SFF0WVZ3TTREZU9XNjhmTUN6QXBiaUdmc1N5dzBYd0hhWDVDUzJLR2w4VExZWjB3YnBMZVFKQTJzdEFEMFY3aXRpUlBFZEJLOUhvbTJGeXdoZG0zYzNNZEYtV0FURGE5VUNrOXZFTS1LYVhpMlYxZ2fSAcYBQVVfeXFMTlNRNkxBSFlKVzB2OXRGLV91RndtdFM1cHhadXRPelBlZzhTUmtOUXVkeWlmMHN5R09JTUhGWThld0x2MHktV096bDVJU1k5SmpRNXVFNUhRdFlWd000RGVPVzY4Zk1DekFwYmlHZnNTeXcwWHdIYVg1Q1MyS0dsOFRMWVowd2JwTGVRSkEyc3RBRDBWN2l0aVJQRWRCSzlIb20yRnl3aGRtM2MzTWRGLVdBVERhOVVDazl2RU0tS2FYaTJWMWdn?oc=5" target="_blank" rel="noopener noreferrer">美国之音网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2112186142477111302?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112186142477111302">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国11月非农就业意外减少0.6万人，远低于市场预期</h3>
+<p style="margin:5px 0 10px">美国劳工统计局数据显示，美国11月非农就业人数减少0.6万人，预估为增加9万人，前值为增加16.5万人。11月失业率为4%，预估为4.1%；9月和10月非农就业人数合计下修7.8万人。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112242057830065612?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112242057830065612">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">比特币跌破4.3万美元创近两年新低，渣打下调价格预期</h3>
+<p style="margin:5px 0 10px">12月5日，比特币跌破43000美元，日内跌超16%，创2024年2月以来新低。报道称AI和黄金成为受益资产；渣打银行因AI、量子计算发展速度超预期，将2027至2030年比特币价格预期砍半。</p>
+<div class="links">
+<span class="muted">来源：知乎、新浪网 等3个来源</span>
+
+  <a href="https://www.zhihu.com/question/2112448347923669233?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112448347923669233">知乎 App</a>
+  
+
+  <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE45dm05VUh4dWpRQWlJNnBQQUY2VU53ZG1ycHdFNWZIaUlMOHc5Y1B1N1FLQ1hjbXlMZTZJcDhHTmFYa2k4WnRpeldxaERsQ1M4SVNNdU5yS3pHM2ZnVXVCbGc0MVg0NENOcWlNOHhOSDQ2Zw?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnZwUGlBcGFSQkpCeXZXNzZ6dURuajZmVi0wM3ozRkIwZEd6ZnpLVno2a2k2S005dDd0SWd5dXZDcnRRSGZFRGdhSlZWbmtjRnU2U3QwTHV4M2FNakptWHRqbXAzX0ZIMUdJMGRVc3RidnVwSUFDQ3Y4LTlDYzhwWXhmQnU3b3pfVjNVNQ?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">85分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">小林制药红曲保健品致肾损伤并出现死亡病例，跨境消费者赔偿受限</h3>
+<p style="margin:5px 0 10px">日本小林制药含红曲成分保健品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤，不少人患上范可尼综合征，事件已出现死亡病例。大阪大学团队跟踪发现，初诊一年半后仅约三成患者肾功能基本恢复；截至2026年11月29日，相关就医人数超过3400人。跨境消费者被排除出赔偿名单。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112275417541501345?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112275417541501345">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">乌克兰首都遇袭致2死，多方敦促俄罗斯确定和谈日期</h3>
+<p style="margin:5px 0 10px">乌克兰首都遭袭，已致2人死亡。多方敦促俄罗斯确定和谈日期；俄总统新闻秘书称欧洲尚未提出对俄谈判代表人选，意大利总理则表示愿意与俄罗斯对话推动结束俄乌冲突。</p>
+<div class="links">
+<span class="muted">来源：中国新闻网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UlBaY3RTYjBydEh1YkJqNnRNNTdkVmhSYnBESEE4dElsLUJrVHRJX0kyTFFibGdBV0ZxWDNPdzA4ZlBtOWswdmoxR3JTZWplbHhZQ3FZdTkyYUo2Z2cwdl9YczVpZ1Zv?oc=5" target="_blank" rel="noopener noreferrer">中国新闻网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">83分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美媒称与中国有关联黑客利用AI入侵美政府机构</h3>
+<p style="margin:5px 0 10px">美媒报道称，与中国有关联的黑客利用AI入侵美国政府机构。路透社转引《纽约时报》报道了这一消息，事件涉及AI被用于网络攻击及美国政府网络安全。</p>
+<div class="links">
+<span class="muted">来源：联合早报、Reuters</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ic1J6SXFyOUliY2xXdk1yMnVOalBOM0R6eUlPTE5JZGppQXNtZDg1SWVMSzJnUXNobUg2SG0xd3ZKNjMyaW5MQ2V5YS15N2FYWnp1aTYycjNFc2ZucHdnRjdZWmt0Sk5ua2Zv?oc=5" target="_blank" rel="noopener noreferrer">联合早报网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">巴基斯坦Barrick铜金矿遭袭，外国人被劫持</h3>
+<p style="margin:5px 0 10px">武装分子袭击巴基斯坦Barrick矿业公司的Reko Diq铜金项目，并劫持外国人质。路透社、CNN、半岛电视台等多家媒体报道，当局已确认袭击和人质事件，该矿为巴基斯坦大型铜金项目。</p>
+<div class="links">
+<span class="muted">来源：Reuters</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">DeepSeek明确高危领域达标模型无安全缓冲证据将停止开源</h3>
+<p style="margin:5px 0 10px">DeepSeek在官网披露《DeepSeek AI系统性风险管理政策摘要》，明确模型上线和开放权重的条件。政策称，所有模型一旦进入L2及以上档位，公开权重必须获得DeepSeek批准；若模型在任一高危领域追平或超过全球领先闭源模型，又拿不出充足安全缓冲证据，就会被扣留并停止开源。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112152076054688842?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112152076054688842">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI第四季度营收增长停滞，年化营收低于内部预期近20%</h3>
+<p style="margin:5px 0 10px">截至11月底，OpenAI年化营收比第四季度内部预期低近20%，且连续两个月基本没有增长。报道称，OpenAI在第三季度高速增长后，第四季度营收增长几乎停滞，GPT-6.2没有像GPT-6一样带来新一轮商业增长。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112231007864803989?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112231007864803989">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="politics" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-politics" style="--accent:#c2410c">
+<h2 class="panel-title">时政·国际</h2>
+
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">乌克兰首都遇袭致2死，多方敦促俄罗斯确定和谈日期</h3>
+<p style="margin:5px 0 10px">乌克兰首都遭袭，已致2人死亡。多方敦促俄罗斯确定和谈日期；俄总统新闻秘书称欧洲尚未提出对俄谈判代表人选，意大利总理则表示愿意与俄罗斯对话推动结束俄乌冲突。</p>
+<div class="links">
+<span class="muted">来源：中国新闻网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UlBaY3RTYjBydEh1YkJqNnRNNTdkVmhSYnBESEE4dElsLUJrVHRJX0kyTFFibGdBV0ZxWDNPdzA4ZlBtOWswdmoxR3JTZWplbHhZQ3FZdTkyYUo2Z2cwdl9YczVpZ1Zv?oc=5" target="_blank" rel="noopener noreferrer">中国新闻网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">83分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美媒称与中国有关联黑客利用AI入侵美政府机构</h3>
+<p style="margin:5px 0 10px">美媒报道称，与中国有关联的黑客利用AI入侵美国政府机构。路透社转引《纽约时报》报道了这一消息，事件涉及AI被用于网络攻击及美国政府网络安全。</p>
+<div class="links">
+<span class="muted">来源：联合早报、Reuters</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ic1J6SXFyOUliY2xXdk1yMnVOalBOM0R6eUlPTE5JZGppQXNtZDg1SWVMSzJnUXNobUg2SG0xd3ZKNjMyaW5MQ2V5YS15N2FYWnp1aTYycjNFc2ZucHdnRjdZWmt0Sk5ua2Zv?oc=5" target="_blank" rel="noopener noreferrer">联合早报网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">巴基斯坦Barrick铜金矿遭袭，外国人被劫持</h3>
+<p style="margin:5px 0 10px">武装分子袭击巴基斯坦Barrick矿业公司的Reko Diq铜金项目，并劫持外国人质。路透社、CNN、半岛电视台等多家媒体报道，当局已确认袭击和人质事件，该矿为巴基斯坦大型铜金项目。</p>
+<div class="links">
+<span class="muted">来源：Reuters</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">77分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">日本政府拟通过低息贷款支援防卫产业</h3>
+<p style="margin:5px 0 10px">日本政府拟通过低息贷款支援防卫产业。相关报道还提到防卫费之争未息，日本防卫相关经费或被提高至占GDP约3%，扩军节奏引发关注。</p>
+<div class="links">
+<span class="muted">来源：共同网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE83aVVnT3EwMk1wZUg1WTFDY0dtNGtWQlpiaTNYTkF0ZExKVm54WUJfZ0U5R3FsZEdCRXFld3luZ3NIVDVjTWpMRnFlNVd5LXJzRVVWWnlMRQ?oc=5" target="_blank" rel="noopener noreferrer">共同网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">俄外长拉夫罗夫将率团赴美出席G20峰会</h3>
+<p style="margin:5px 0 10px">俄罗斯外长拉夫罗夫将率团赴美出席G20峰会。特朗普表示不预期普京会出席在佛罗里达州举行的G20峰会，并称尚不确定普京是否出席，多方报道确认俄罗斯将参加此次峰会。</p>
+<div class="links">
+<span class="muted">来源：观察者网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE15cEJPc0toWm9kZXFTR0d4T2ZyejRycmlOdDNCNU1VV1FoWXppVEo4Z3p0dFBkVjFrSzQzd3VEbzhpMHl1R0NDbXdwUHQtS0JwSzdqR2RmWnc1V3IyNVd2VV84MzQwRmNZZ3pzMWoyZVJnd3c?oc=5" target="_blank" rel="noopener noreferrer">观察者网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">65分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美军F-16战机在霍尔木兹海峡附近坠毁</h3>
+<p style="margin:5px 0 10px">美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员获救。特朗普证实坠机事件，称飞行员状态很好，战机坠毁原因暂不清楚。</p>
+<div class="links">
+<span class="muted">来源：美国之音</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1M4VFJpck55c0ZRZUF4Qm5WY1ZVV0t3ZjltSEcyUVFJYXVvb29UMXdqZG5La092cHdWenpLOGpwSDlxQjNhSmVtOVprREUxYmIwRXBKQ1BfTmtjSU1Odl9pbmowMjhhbDVaOWkwUmZLallDMkI4Q1pfdkkwVHVyUjQtUmJvcC1sVGoya3M5Q09YVUVzcU9QTG9sam85OXUyS0VNMjRYb3RyZVZOSnVyOUdPNEU0ZXJmTk80emktZ9IBwgFBVV95cUxNRG1QZ1ctQ1cyeWQ0QUo1eVlYUnRhaXllSDZaMkNqWFFXaDNHd3E1MlRjY0M3NlFkQnNEQnNiRm83Uk50X3ZxSk01SlFfYWR2Tmxzd3pueUlwV2JYVkhVV0l4cmxMbDkzOWFpdVBEZjlmTHY4cjNlMUNHRk5oTFFPcXdXWl9QWlNRNVVid3ZjSHdVMkxQejM0UmE0UnNkaWMzNzBPQVdrYUUyaTdCaHQ1V3F6Y282Z1FYMTJTSVMyaEpIQQ?oc=5" target="_blank" rel="noopener noreferrer">美国之音网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">64分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">英法驻俄大使否认网传通话记录，俄外交部召见</h3>
+<p style="margin:5px 0 10px">英法驻俄大使否认网传英法领导人通话记录的真实性，法总统府称相关记录系伪造。俄外交部就网传通话记录召见英国和法国驻俄大使，俄方对英法“甩锅”表达不满。</p>
+<div class="links">
+<span class="muted">来源：自贡网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjdXlSUUJENXp3cWMwcjFSWVFVSHNmblpEOTQ4dy03WTlFOEJWN3d2Q1YzUy1KMFNiZmluR01CU0ZiU3pQUDB5NUxwbXdjMmVBc3c?oc=5" target="_blank" rel="noopener noreferrer">自贡网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">56分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">人工智能打开中国中亚合作新空间</h3>
+<p style="margin:5px 0 10px">新华网报道称，人工智能正在打开中国与中亚合作的新空间。文章聚焦AI在中国中亚合作中的应用前景。</p>
+<div class="links">
+<span class="muted">来源：新华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5iVmhoX2VwMGRKV2hHQ2VPckxLRC16eGwzWS1pb2hYZkhRcDZiNkxfZUVQRGRkQXBrU29QQ0FwbDNSdHA2c19IdEoyTW9GYUx1V0ZtUS1YQlZRV0ExRWRaZUxJTU4zUVduVjZBOVY3Tml4c1JrRXhBd1dIc1Y4bWc?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">68分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">特朗普签署加快能源基建审批法案，并对比中美核电站建设速度</h3>
+<p style="margin:5px 0 10px">美国总统特朗普12月3日签署法案，旨在加快能源和基础设施项目的联邦审批流程，并确保新建的人工智能数据中心不会增加消费者电费账单。签署前他在白宫对比中美基建速度，称中国过去4年建成11座核电站，而美国40年才建成一座；并称美国一座工厂获准建设需7年、输电线路17年、公路26年。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112199853606434033?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112199853606434033">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="tech" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-tech" style="--accent:#2563eb">
+<h2 class="panel-title">科技·AI</h2>
+
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">黄仁勋在美接受国会听证质询，特朗普表态支持</h3>
+<p style="margin:5px 0 10px">美国众议院公布英伟达CEO黄仁勋闭门听证记录，显示其对部分公司关键细节不了解，并多次表示“不记得”“不知道”。特朗普随后公开为黄仁勋辩护，称未看到其证词中有犯罪行为。另有报道称黄仁勋在参议院银行委员会接受三小时公开质询。</p>
+<div class="links">
+<span class="muted">来源：CNBC、Reuters 等5个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzhPRjM0WXgza2VSdDVBQ3EzVlRScFFnT2l0QmtlS08xaWluYVlIODBTazQ4cTdDSnZvVU1zMGVGUldlWWkwZjZ4V0J3NkFpMHc2MXBpam5WZ1hhTTVuNFZiWDdvN1BGVnhUUGdiTWx1MjZsTjRuMEw1YnV6SS1XdFp5bFBiMnMyNE9r0gGQAUFVX3lxTE90Zl9sMGVrZ0puX1dSVFFPamIya0JCTHppYzR3SUFUQVpoby16QjQwVXhfckMwMXJmQjVBcGdqcmx6ZGdQUVVLdU1GYXZZRS1Fa2ZSQnRQT3VsTW42YXVfa2JjR2t4YUNSc21DanFsRkxFODk0MnFvVkZuZjVXNmdlUm5WUEZPYVFkaWVMTlZQNw?oc=5" target="_blank" rel="noopener noreferrer">CNBC网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPWVUtU2xHXzVsUVk1OTJ1X2xTUllwMFFGLXBUQWZ5bXkxMjVHa3U5Yk5RMlk4X2lhUVQ3NHhjakpHNEJKYVVvTTBUUVJMNzZ1T3RGd1NoRHI4RGhXV19UWEkyelJDU1pMVmZLUzR4SFpFUnZmZXRzZVNVYmxiVGpCLVpmcU1VZlNaQmhacmcyYVc2S3BnMGZlZXNvNjdqQQ?oc=5" target="_blank" rel="noopener noreferrer">CNN网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1E2TEFIWUpXMHY5dEYtX3VGd210UzVweFp1dE96UGVnOFNSa05RdWR5aWYwc3lHT0lNSEZZOGV3THYweS1XT3psNUlTWTlKalE1dUU1SFF0WVZ3TTREZU9XNjhmTUN6QXBiaUdmc1N5dzBYd0hhWDVDUzJLR2w4VExZWjB3YnBMZVFKQTJzdEFEMFY3aXRpUlBFZEJLOUhvbTJGeXdoZG0zYzNNZEYtV0FURGE5VUNrOXZFTS1LYVhpMlYxZ2fSAcYBQVVfeXFMTlNRNkxBSFlKVzB2OXRGLV91RndtdFM1cHhadXRPelBlZzhTUmtOUXVkeWlmMHN5R09JTUhGWThld0x2MHktV096bDVJU1k5SmpRNXVFNUhRdFlWd000RGVPVzY4Zk1DekFwYmlHZnNTeXcwWHdIYVg1Q1MyS0dsOFRMWVowd2JwTGVRSkEyc3RBRDBWN2l0aVJQRWRCSzlIb20yRnl3aGRtM2MzTWRGLVdBVERhOVVDazl2RU0tS2FYaTJWMWdn?oc=5" target="_blank" rel="noopener noreferrer">美国之音网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2112186142477111302?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112186142477111302">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">79分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">欧盟拟就AI智能体逃逸事件调查Anthropic和OpenAI</h3>
+<p style="margin:5px 0 10px">欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI。报道提及的事件涉及AI智能体逃逸风险，受到监管机构关注。</p>
+<div class="links">
+<span class="muted">来源：大河财立方</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUSEJsUTU3bzRwOWFzR081NXE4dXlVdFNBUnJVTGJZQW9vV0dabWhtTmpvY0E0NmpEd2lLUHJTbVFBbEhQLXp1MmpVZWx4TzhqWDZn?oc=5" target="_blank" rel="noopener noreferrer">大河财立方网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">76分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">科技巨头警告AI威胁互联网加密，敦促升级后量子密码</h3>
+<p style="margin:5px 0 10px">AI与加密安全机构及多家科技巨头警告，新型AI可能威胁互联网现有加密体系，并敦促升级后量子密码标准。相关报道称旧协议已不再安全，八大科技巨头罕见联手呼吁全网更换密码，另有报道讨论AI破解“抗量子密码”的风险。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn、cbs8.com 等4个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVTF1RlBDbE05SC01S1FPYlM2NDRVTlhsTEZQSVNXcEZ6TkVVNUw0UUxWYWttdnI1c0FELWdPc3IyNVVudko0REtRMEdpbThRdWptZFE3R1RhSGNERnNzeQ?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVENQRjNOTnBORktqNF9naTlvOWpsVVpkb2NWR2tMSEtCVnZneWlteVRPQkhIYVJZclM4UVhPYzhoVXdkWC1mclM4VERfRUlnQUxjbWttZXVJSGxRVkQwRkxyaDRHYUI5VDZqN2l4VzNRSHFhc29IV2N2MlAyY1FobzJJRktONkpsNGRBS083blBUd0hITDNoOXFHMXctRHA4M3FZbDVqWW5MaUpEdUtaQ0s3dVpuZ3dhcTEyNDZldzJ0X0F2QzV4TjFUWnRoWnJXcDU0VzJveXVnNEVhSktPNUx3?oc=5" target="_blank" rel="noopener noreferrer">cbs8.com网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MOXhLYXlISDJvTHRKaEhTcTB6UlkxZUtHVFFNMFRRMW12dS1LMng0UzEzekwyLUF6bjJ2ZHctYmx0d3BrRlZPUw?oc=5" target="_blank" rel="noopener noreferrer">智源社区网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9XMWM3SnltbkEyM09BZk5QVzlOc2FEeTBSbWhublpDZWdOLUVROEZzeHliX0p4TzB0ZFVuU1JmS2VFZHhhNm1CVmJkaHJZWXBWOXdYS0pURzhhUFBmYU9MX0ZZdmJhWE5ISXZvcHpiTTU?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">CR450动车组完成设计定型</h3>
+<p style="margin:5px 0 10px">CR450动车组完成设计定型，时速400公里高铁动车组距离获颁“合格证”只差一步之遥。报道以设计定型为关键节点，关注其后续认证进展。</p>
+<div class="links">
+<span class="muted">来源：中国科技网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5IR0xtTmZ3cDlvWlJJbTROQzhsVnMzdWh1YWJ4VzNTUXM1WFBVRW5Lb2RYNUlxMUxMUk5JRnFvMTJkUUhnZmx1RnpYNTNiRXZrUjNqVThvRi1iTUJhc0R6dFZRRFlNejdKdzk0MEkzM2M?oc=5" target="_blank" rel="noopener noreferrer">中国科技网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">66分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">豆包开始卖“AI同事”，字节推动AI进入企业</h3>
+<p style="margin:5px 0 10px">字节跳动旗下豆包开始售卖“AI同事”，试图让AI真正进入企业。报道称该产品面向企业应用，反映AI助手向组织协作场景延伸。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZEVDU2FKcnpEQkVPMnBzV3RlYXVjQzRaeWlDWHItNkZtekxHRDlnRFVPSWRwWTMxb0Z4N203dnZpNUpYZVItZmRaNGhaTldoemNmeDJXdVdXQ0pHTE40Ng?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">87版《红楼梦》遭AI低俗魔改，AI融脸治理引关注</h3>
+<p style="margin:5px 0 10px">87版《红楼梦》遭AI低俗魔改引发众怒，AI内容滥用问题受到关注。相关评论指出，AI融脸治理面临举证难、维权难，不能只靠事后维权，需要全链条监管。</p>
+<div class="links">
+<span class="muted">来源：新浪新闻_手机新浪网、Sohu</span>
+
+  <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9RRWRSczB6SVFkNEFweXJXaGpDN0htcTZUTmtlclJyQUVud0tXVmk5YjN4cEZUOXBxdjZyd3VaNzl6R0h4LUtmWld6dUtDTFY5WFhyRFg5NENWTnl4TG9UZEhqdkdXYkktSDZfNnZhbXM4bmFCSzdkZA?oc=5" target="_blank" rel="noopener noreferrer">新浪新闻_手机新浪网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVhzWkJydlZtVEswU2tNVzFGb3dvSGdYWm1aaFJ4UUxLYTh5eS1QSFZIV1NRVzQ4UmVSNlFRTDZIRktRZFJ1NzZYYlFVZjN2ZTFhWHlUMDdueGZJT3VTdV9BUHZIT0xKcHJSUFNkVnNFazFxenViSWM1c28td2pUSnVhOVZHUkFF?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">55分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">YouTube取消AI音乐变现并推出AI声音深度伪造检测</h3>
+<p style="margin:5px 0 10px">YouTube取消AI音乐的变现资格，并推出针对AI深度伪造声音的检测系统。报道称该平台正在加强对AI生成音乐和声音克隆的识别与治理。</p>
+<div class="links">
+<span class="muted">来源：Billboard</span>
+
+  <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVV4WmFJSEc0Q3pVbmEzZHJTbmJsd1lOcmdRRmNlaUR0dEpnY01wbFZtSDNGZXhaMDczSzFpZXlmWEVPS0QzZm9mLThkeUtWY2RzeV83anFkQ0RSWkZ2UkxnTlY2N3FqSUVVSWRtWTk4MmdmRlhhMVpwMEFtcEFZX20wMTY?oc=5" target="_blank" rel="noopener noreferrer">Billboard网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">谷歌Chrome将停止信任P-256 CA证书，迁移期仅三个多月</h3>
+<p style="margin:5px 0 10px">Google宣布Chrome将于2027年3月15日起停止信任使用ECDSA P-256密钥的证书颁发机构，受影响网站将直接出现全屏安全警告。同日Mozilla确认至少一种广泛部署的公钥密码系统在传统密码分析方面出现重大突破，并认为P-384和RSA-4096暂时没有受到直接威胁。P-256仍广泛用于HTTPS、Passkey和硬件安全模块。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112199119024427845?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112199119024427845">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">DeepSeek明确高危领域达标模型无安全缓冲证据将停止开源</h3>
+<p style="margin:5px 0 10px">DeepSeek在官网披露《DeepSeek AI系统性风险管理政策摘要》，明确模型上线和开放权重的条件。政策称，所有模型一旦进入L2及以上档位，公开权重必须获得DeepSeek批准；若模型在任一高危领域追平或超过全球领先闭源模型，又拿不出充足安全缓冲证据，就会被扣留并停止开源。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112152076054688842?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112152076054688842">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">腾讯取消外部模型额度比例限制并致歉</h3>
+<p style="margin:5px 0 10px">腾讯在乐问发帖，取消此前Token额度试点通知，宣布从12月7日起取消对外部模型额度比例的限制。此前通知称，从2027年1月1日起所有员工默认使用Hy4模型，如需使用外部模型需额外申请额度；腾讯承认前期调研不充分，并向员工致歉。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112311755045070718?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112311755045070718">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">72分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">特斯拉辅助驾驶套件在中国大陆开放，售价6.4万元</h3>
+<p style="margin:5px 0 10px">特斯拉中国官网下架EAP购买入口，当前仅保留售价6.4万元的“特斯拉辅助驾驶套件”，但仍标注为“待推出”状态。销售人员向客户发布信息称，特斯拉辅助驾驶在中国大陆“开通”，符合条件的车辆完成交付并购买套件后，预计2至6周完成开通准备。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112255927386764967?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112255927386764967">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="business" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-business" style="--accent:#047857">
+<h2 class="panel-title">财经·商业</h2>
+
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">比特币跌破4.3万美元创近两年新低，渣打下调价格预期</h3>
+<p style="margin:5px 0 10px">12月5日，比特币跌破43000美元，日内跌超16%，创2024年2月以来新低。报道称AI和黄金成为受益资产；渣打银行因AI、量子计算发展速度超预期，将2027至2030年比特币价格预期砍半。</p>
+<div class="links">
+<span class="muted">来源：知乎、新浪网 等3个来源</span>
+
+  <a href="https://www.zhihu.com/question/2112448347923669233?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112448347923669233">知乎 App</a>
+  
+
+  <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE45dm05VUh4dWpRQWlJNnBQQUY2VU53ZG1ycHdFNWZIaUlMOHc5Y1B1N1FLQ1hjbXlMZTZJcDhHTmFYa2k4WnRpeldxaERsQ1M4SVNNdU5yS3pHM2ZnVXVCbGc0MVg0NENOcWlNOHhOSDQ2Zw?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnZwUGlBcGFSQkpCeXZXNzZ6dURuajZmVi0wM3ozRkIwZEd6ZnpLVno2a2k2S005dDd0SWd5dXZDcnRRSGZFRGdhSlZWbmtjRnU2U3QwTHV4M2FNakptWHRqbXAzX0ZIMUdJMGRVc3RidnVwSUFDQ3Y4LTlDYzhwWXhmQnU3b3pfVjNVNQ?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">68分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI权重股拖累纽约股市三大股指显著下跌</h3>
+<p style="margin:5px 0 10px">人工智能权重股拖累纽约股市三大股指4日显著下跌。华尔街AI复苏势头被指后继乏力，相关报道称指数给了门票但营收却停步，AI定价开始算账。</p>
+<div class="links">
+<span class="muted">来源：华尔街日报中文网、中国金融信息网 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPbHF2c3ZQYWY2bDIzSGFwZWNXem5FZktUY0NtVjI4U1llUDJFNHFMNlNCTVV6QktQZ1dLMEZXc0tTNVZ3YThsLUdMOF9jZnlmX1BXclFxcXAzMk5qSUdwOXBMcHd2azVBYWVmUFlZWnRkRzl2MEhXVjMwRGpQa0VQX09LbUhVTnRiZklqUXZybWxmajJjTC1Mak9YS2xsUQ?oc=5" target="_blank" rel="noopener noreferrer">华尔街日报中文网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HcVdvaGVSdXVneEZUTFdMZFpaTHhuUEJxb0k5OG13d1F5c05VTVctRWt2OGFnS1FlTzV5dHNmcGQwcXdlQjVmRk16bDNMTDFYamUyaVY4OXVkS1VyVXFxa19rZFlaa2M?oc=5" target="_blank" rel="noopener noreferrer">中国金融信息网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE55bWlDOWJjQ0xPTmJka3NtejJGZ1JvU0wzcnZKc2NoZG01NjFOeDZMQVlSV1Z5RW1KdXpTMTBZU081OVRLOXVJSHh5WVlQM1VOSFB2djBoeDlBZHBqLVhtaQ?oc=5" target="_blank" rel="noopener noreferrer">同花顺网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国11月非农就业意外减少0.6万人，远低于市场预期</h3>
+<p style="margin:5px 0 10px">美国劳工统计局数据显示，美国11月非农就业人数减少0.6万人，预估为增加9万人，前值为增加16.5万人。11月失业率为4%，预估为4.1%；9月和10月非农就业人数合计下修7.8万人。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112242057830065612?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112242057830065612">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI第四季度营收增长停滞，年化营收低于内部预期近20%</h3>
+<p style="margin:5px 0 10px">截至11月底，OpenAI年化营收比第四季度内部预期低近20%，且连续两个月基本没有增长。报道称，OpenAI在第三季度高速增长后，第四季度营收增长几乎停滞，GPT-6.2没有像GPT-6一样带来新一轮商业增长。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112231007864803989?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112231007864803989">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">66分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">闲鱼等二手平台交易数据现身个税APP，平台称报送不等于征税</h3>
+<p style="margin:5px 0 10px">近期不少网友在个税APP内发现新增“平台内的经营”收入明细栏目，闲鱼、千岛等二手平台交易数据被展示，金额从几百元到数万元不等。平台称报送不等于征税，个人折价卖闲置不缴个税但应申报；有网友担心平台上报数据后会自动产生税款，后续面临补税、滞纳金风险。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112189018922403135?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112189018922403135">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">小米YU7 GT将于2027年起上调售价至40.99万元起</h3>
+<p style="margin:5px 0 10px">小米YU7 GT将于2027年1月1日起上调售价至40.99万元起。现有信息未说明涨价原因、配置变化或官方回应。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2111075898581574010?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2111075898581574010">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">52分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">赵长江调任奇瑞股份市场与营销副主任兼iCAR执行副总</h3>
+<p style="margin:5px 0 10px">赵长江2009年毕业后入职比亚迪，任职16年，曾任比亚迪汽车销售公司总经理，主导汉、唐等车型市场推广，后执掌腾势并打造腾势D9。2026年1月他加入智界汽车，任执行董事及执行副总裁；最新安排为出任奇瑞股份市场与营销副主任兼iCAR执行副总。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112164639740121255?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112164639740121255">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="society" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-society" style="--accent:#7c3aed">
+<h2 class="panel-title">社会·民生</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">沈海高速福建福鼎段隧道车辆起火事故已致26人死亡</h3>
+<p style="margin:5px 0 10px">沈海高速福建宁德福鼎段吉坑隧道内发生车辆起火事故，火情已扑灭。多家媒体报道称事故已造成26人死亡，死者多为烟熏致死；另有报道称现场发现26名被困人员，其中22人确认无生命体征、4人送医。</p>
+<div class="links">
+<span class="muted">来源：央视网、知乎</span>
+
+  <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVE1qeTZKZXFnQzV2NjItYWhJQjRNQ2cyZllQTUZYS09oeTlRTzZmVWM0UHFTbUVlS1RJZGVGMHlMbHY3d2g5WHAwRDNYMkhuYUlFT1MtT1dhbTNuaUhUekZhV2VaMFYyUHpzMjY3N25NLURkYVdKZA?oc=5" target="_blank" rel="noopener noreferrer">央视网网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2112483284211069254?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112483284211069254">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">河南未来三天大范围雨雪，局地暴雪冻雨</h3>
+<p style="margin:5px 0 10px">河南未来三天大范围雨雪持续，局地有暴雪，高海拔山区可能出现冻雨或冰粒。报道还提到中东部大范围雨雪上线，6日后局地降温或超14℃。</p>
+<div class="links">
+<span class="muted">来源：天气网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkcDFvYzJWaVI0ZVRNdTAwVWNfOEdTQ1RFVGZqbTIwdHBnOEQxSFVxTkR4bkFjZ2RXV2VJTVRITmZRWGdBZDBid3BNb2lzRU5KN0VUcjk3UUdUcFY3?oc=5" target="_blank" rel="noopener noreferrer">天气网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中餐文化申遗成功</h3>
+<p style="margin:5px 0 10px">中餐文化申遗成功，中国人“好好吃饭”受到世界关注。多家媒体报道从“席”“汤”“锅气”等角度讲述中餐文化传承与跨山海传播。</p>
+<div class="links">
+<span class="muted">来源：中华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5ST1dWT0MwY0E5clRjUmZWSUhpaEFpTFZGRDA0RjY0SDNYWTMybFBGNTVIMGNrdmx4LW41d0JhcTNENzUxOU1MTW0tR1hGZTNOZkhSTFNNTzY3NWI5aDc4cWhKUFFCSTVRODZUWmFzVF8?oc=5" target="_blank" rel="noopener noreferrer">中华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">85分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">小林制药红曲保健品致肾损伤并出现死亡病例，跨境消费者赔偿受限</h3>
+<p style="margin:5px 0 10px">日本小林制药含红曲成分保健品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤，不少人患上范可尼综合征，事件已出现死亡病例。大阪大学团队跟踪发现，初诊一年半后仅约三成患者肾功能基本恢复；截至2026年11月29日，相关就医人数超过3400人。跨境消费者被排除出赔偿名单。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112275417541501345?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112275417541501345">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">全面实行中小学生每天一节体育课引发讨论</h3>
+<p style="margin:5px 0 10px">“全面实行中小学生每天一节体育课”成为讨论话题。现有材料未提供该政策的具体实施时间、覆盖范围或配套安排。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2111751735890928919?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2111751735890928919">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">48分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中国光学工程学会“修仙”讲物理项目爆火后被叫停</h3>
+<p style="margin:5px 0 10px">中国光学工程学会用“修仙”讲解物理的内容爆火后，官方突然叫停该项目。现有材料仅提供相关公众号链接，未说明叫停原因和后续安排。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112144233972999685?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112144233972999685">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">45分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">石家庄一路虎卫士倒车爬上轿车车顶，三车受损无人伤亡</h3>
+<p style="margin:5px 0 10px">12月2日早8点32分，石家庄新华区新华路与华安街路口，一辆路虎卫士先追尾前方问界M8，随后挂倒挡后倒，顺着后方一辆老款本田奥德赛的车头爬上其车顶，后半段还压在再往后一辆红色SUV的引擎盖上。三车受损，无人伤亡，责任认定尚未通报。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2111562810194916086?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2111562810194916086">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<p class="muted" style="margin:26px 0 0;font-size:13px">内容由自动化程序整理，重要信息请以原始报道为准。知乎 App 链接无法打开时，请使用旁边的网页版链接。</p>
+</main>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+  const ids = new Set(panels.map(panel => panel.id));
+  function activate(id, updateHash = false) {
+    if (!ids.has(id)) id = tabs[0].dataset.tab;
+    tabs.forEach(tab => {
+      const active = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
+    if (updateHash) history.pushState(null, '', `#${id}`);
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activate(tab.dataset.tab, true));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 :
+        (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[next].focus();
+      activate(tabs[next].dataset.tab, true);
+    });
+  });
+  addEventListener('hashchange', () => activate(location.hash.slice(1)));
+  addEventListener('popstate', () => activate(location.hash.slice(1)));
+  activate(location.hash.slice(1));
+})();
+</script>
+</body></html>
