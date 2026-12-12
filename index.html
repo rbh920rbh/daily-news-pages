@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#e9edf3;color:#20242c;font:15px/1.7 Arial,'PingFang SC',sans-serif}
+a{color:#1459a6}
+.shell{width:min(920px,calc(100% - 20px));margin:18px auto;padding:28px;background:#f9fafc;border-radius:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;position:sticky;top:0;
+  z-index:10;background:#f9fafc}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 15px;background:#dce5f0;color:#25405f;
+  font:700 14px/1.2 inherit;cursor:pointer}
+.tab:hover{background:#cbdced}
+.tab[aria-selected="true"]{background:#1769e0;color:#fff;box-shadow:0 4px 12px rgba(23,105,224,.25)}
+.tab:focus-visible{outline:3px solid #80b7ff;outline-offset:2px}
+.js .tab-panel{display:none}
+.js .tab-panel.active{display:block}
+.panel-title{margin:20px 0 2px;border-left:5px solid var(--accent);padding-left:10px;font-size:21px}
+.item{border-top:1px solid #d9dee7;padding:18px 0}
+.score{display:inline-block;background:#dce9f8;color:#123f72;border-radius:12px;padding:1px 9px;margin-right:8px}
+.muted{color:#5e6877}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.6}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+@media (max-width:600px){.shell{width:100%;margin:0;padding:20px 15px;border-radius:0}.tabs{margin:0 -15px;padding:4px 15px 12px}}
+@media (prefers-color-scheme:dark){
+  body{background:#10141b;color:#edf1f7}.shell,.tabs{background:#1b212b}.muted{color:#b9c2cf}
+  .item{border-color:#394453}a{color:#8fc5ff}.tab{background:#263b53;color:#d9ebff}
+  .tab[aria-selected="true"]{background:#287dcc;color:#fff}.score{background:#263b53;color:#d9ebff}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+<h1 style="margin:0 0 4px;font-size:28px;line-height:1.3">每日简报</h1>
+<div class="muted" style="margin-bottom:20px">2026-12-12 19:49 · 最近24小时</div>
+<div class="tabs" role="tablist" aria-label="简报分类">
+
+  <button class="tab" type="button" role="tab" id="tab-highlights"
+    aria-controls="highlights" aria-selected="true"
+    tabindex="0" data-tab="highlights">今日重点 <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-politics"
+    aria-controls="politics" aria-selected="false"
+    tabindex="-1" data-tab="politics">时政·国际 <span aria-hidden="true">3</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-tech"
+    aria-controls="tech" aria-selected="false"
+    tabindex="-1" data-tab="tech">科技·AI <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-business"
+    aria-controls="business" aria-selected="false"
+    tabindex="-1" data-tab="business">财经·商业 <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-society"
+    aria-controls="society" aria-selected="false"
+    tabindex="-1" data-tab="society">社会·民生 <span aria-hidden="true">9</span></button>
+
+</div>
+
+<section id="highlights" class="tab-panel active" role="tabpanel"
+  aria-labelledby="tab-highlights" style="--accent:#ca8a04">
+<h2 class="panel-title">今日重点</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中央经济工作会议定调2027，释放扩内需与就业优先信号</h3>
+<p style="margin:5px 0 10px">中央经济工作会议释放多重政策信号，定调2027年经济工作。会议部署扩大内需、就业优先和财政政策，并强调以高质量发展促进居民增收。</p>
+<div class="links">
+<span class="muted">来源：新华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1SZnczMXM0bW1QcDR5T3BKTVExYnJoQ1BmM1pJOVI0WUJuTXZUdFdpY2djbWhuQlI2aFdTb1dUMXE3N0ZVSU9sRDlRZ200dW5VTkM5RVl6R2Z2U2J5a3R1eFlmRWdNWkdFTlZTMzFKOTBZY2wyY3Rz?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">90分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国AI投资热潮风险信号显现，数据中心融资承压</h3>
+<p style="margin:5px 0 10px">WSJ等报道警告，美国对AI的空前押注出现风险信号，AI股票遭抛售，数据中心延期和电网担忧升温。Nscale与Anthropic的数据中心因资金紧张停工，暴露出英伟达AI融资链条的薄弱环节。</p>
+<div class="links">
+<span class="muted">来源：WSJ、Fortune</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5" target="_blank" rel="noopener noreferrer">WSJ网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5" target="_blank" rel="noopener noreferrer">Fortune网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">塞尔维亚军工厂爆炸致约700人受伤，有人员死亡</h3>
+<p style="margin:5px 0 10px">塞尔维亚首都贝尔格莱德郊区一军工厂发生多次爆炸，造成人员死亡、约700人受伤，1名消防员殉职。武契奇称爆炸事件存在诸多疑点。</p>
+<div class="links">
+<span class="muted">来源：新华网、AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUlYY0M1ZkQzcDlmVXIxbnNzQW80T1ZESHN5UXhZai0wbHlIV3dEQndEWEFtanRTdXZqNTBESk5sRUNrTFJOQlBmNTVfR1h5WEttVmVIejdvdWxmamhMRWc4dFZmZjRzd0NBdHJTa1d1bkRjVGlzNVJMNXVWa3dndXFubVNWZw?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">华为今年营收有望首次突破万亿元</h3>
+<p style="margin:5px 0 10px">材料称华为今年营收有望首次突破万亿元。相关内容回顾，华为在2021年左右发展略有收缩，但近几年发展突飞猛进，并围绕其快速增长原因展开讨论。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2115033746873247321?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2115033746873247321">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI发布GPT-6.3 Astra，AI竞赛压力下推出新模型</h3>
+<p style="margin:5px 0 10px">OpenAI发布GPT-6.3 Astra，寻求在竞争中跟上Anthropic。该模型已在GitHub Copilot上线，并发布系统卡与基准信息；发布之际，外界对放缓AI竞赛的呼声增强。</p>
+<div class="links">
+<span class="muted">来源：Reuters、Tech Xplore</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5" target="_blank" rel="noopener noreferrer">Tech Xplore网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">也门胡塞武装控制监狱遭空袭，死亡人数升至41人</h3>
+<p style="margin:5px 0 10px">也门胡塞武装控制的监狱遭空袭，死亡人数升至41人。沙特与胡塞武装互相袭击加剧，胡塞威胁报复。</p>
+<div class="links">
+<span class="muted">来源：AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">国际油价单日大跌超7%，航空股集体走高</h3>
+<p style="margin:5px 0 10px">12月11日晚国际油价延续下跌，WTI原油期货跌7.14%报76.058美元/桶，布伦特原油期货跌6.77%报84.071美元/桶。油价大跌带动美股航空股集体上涨，多只航空股涨超6%。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114861969903769230?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114861969903769230">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中国大模型全部跌出Artificial Analysis榜单前十</h3>
+<p style="margin:5px 0 10px">截至12月8日，Artificial Analysis最新大模型综合能力排行榜前十被Anthropic、OpenAI和Google三家美国闭源模型厂商包揽，中国大模型全部跌出前十。排名最高的中国大模型MiniMax-M4智能指数为47分，材料称中美模型能力差距进一步拉大。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2113740144238923884?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2113740144238923884">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中国对皖豫鄂湘黔启动低温雨雪冰冻四级应急响应</h3>
+<p style="margin:5px 0 10px">两部门对安徽、河南、湖北、湖南、贵州启动国家低温雨雪冰冻灾害四级应急响应。多地备足融雪剂、草垫麻袋和除雪机械，部署应对雨雪降温天气。</p>
+<div class="links">
+<span class="muted">来源：新华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE03eVJUeXk2NU1KU2xsU1d0dE5abE03UFRjM082N1o3OS1oZThpd2M3MUd6MEl2OE1oLUExaW8zRGZOUjNjb29oZ3V5ajF3TFhWTHJoUDJKVjVJc2ZPYUtaVEVVQkRpbDkyQkZqRlhsNEM2WjR6Zm9XWEhCWGZNdw?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">国家电网招考撞题被通报，警方介入并将重考</h3>
+<p style="margin:5px 0 10px">12月12日，国家电网有限公司在官网通报招考撞题，表示已报案并将重新组织电工类招考。武汉市东湖新技术开发区公安分局同日通报国家电网考试试题疑似泄题。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2115142214062041061?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2115142214062041061">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="politics" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-politics" style="--accent:#c2410c">
+<h2 class="panel-title">时政·国际</h2>
+
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">塞尔维亚军工厂爆炸致约700人受伤，有人员死亡</h3>
+<p style="margin:5px 0 10px">塞尔维亚首都贝尔格莱德郊区一军工厂发生多次爆炸，造成人员死亡、约700人受伤，1名消防员殉职。武契奇称爆炸事件存在诸多疑点。</p>
+<div class="links">
+<span class="muted">来源：新华网、AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUlYY0M1ZkQzcDlmVXIxbnNzQW80T1ZESHN5UXhZai0wbHlIV3dEQndEWEFtanRTdXZqNTBESk5sRUNrTFJOQlBmNTVfR1h5WEttVmVIejdvdWxmamhMRWc4dFZmZjRzd0NBdHJTa1d1bkRjVGlzNVJMNXVWa3dndXFubVNWZw?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">也门胡塞武装控制监狱遭空袭，死亡人数升至41人</h3>
+<p style="margin:5px 0 10px">也门胡塞武装控制的监狱遭空袭，死亡人数升至41人。沙特与胡塞武装互相袭击加剧，胡塞威胁报复。</p>
+<div class="links">
+<span class="muted">来源：AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">日本自卫队员参加模拟被俘拷打私训后死亡</h3>
+<p style="margin:5px 0 10px">据NHK12月10日报道，多家日媒曝光日本陆上自卫队一名20多岁三等陆尉今年9月参加一场“私下训练”后死亡。其他队员透露，该训练旨在锻炼“忍受拷问能力”，受训者被袋子蒙头并受到拷打，防卫大臣小泉进次郎等因此受到舆论抨击。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114514849917056605?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114514849917056605">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="tech" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-tech" style="--accent:#2563eb">
+<h2 class="panel-title">科技·AI</h2>
+
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI发布GPT-6.3 Astra，AI竞赛压力下推出新模型</h3>
+<p style="margin:5px 0 10px">OpenAI发布GPT-6.3 Astra，寻求在竞争中跟上Anthropic。该模型已在GitHub Copilot上线，并发布系统卡与基准信息；发布之际，外界对放缓AI竞赛的呼声增强。</p>
+<div class="links">
+<span class="muted">来源：Reuters、Tech Xplore</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5" target="_blank" rel="noopener noreferrer">Tech Xplore网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">76分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI驱动网络攻击与漏洞风险升温，黑客利用AI寻找密钥</h3>
+<p style="margin:5px 0 10px">多家报道警告AI驱动网络攻击加速、安全漏洞增多。黑客组织NemesIIS利用ARTEX AI寻找ASP.NET密钥，以维持补丁后的访问权限。</p>
+<div class="links">
+<span class="muted">来源：Washington Examiner、CNN 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1nblczQnhvd0tYRVNXTFVMM3cyYUQ1cWZCbE4ybVZhX2hQbkNNUVdvNzB2anpsNENxS3loWkIyTmFCU1N4NHNFX09uTm5GVHA1Sm42dDdfSlJTUjZDZmxtWlh5eUtUZV9MNzgtSnFuTU5XNDRSLUdF?oc=5" target="_blank" rel="noopener noreferrer">Washington Examiner网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE0xZ00xZkV5UTBocmUzWmJyQXlSblJMZ2ZybkRZY3RfcWF2dkhDdkdwY0NqTUtmVnhNRHVGQzZkeEUtVV9EX1Jpd0IwTjkyMGoxQ0ZZWmgwc0hJaXVaSjVKenZRd09hcDl2SmpDR01RTGFKSTJ2dzluVg?oc=5" target="_blank" rel="noopener noreferrer">CNN网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5" target="_blank" rel="noopener noreferrer">The Hacker News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">第十六届中国航展举行，无人机与AI办公应用亮相</h3>
+<p style="margin:5px 0 10px">第十六届中国航展举行，适逢中国航展三十周年，黄坤明到航展考察调研。中国航天科技集团多款无人机亮相，军用无人机竞争转向体系化、智能化；WPS以独家AI办公合作伙伴身份亮相。</p>
+<div class="links">
+<span class="muted">来源：南粤清风网、www.mrjjxw.com 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZlpTT2RaLVNFNHZPeUQxN0RFUTFwbS1pSnNxY0FUVDdaS1hSQi1RWi0taVFHZ3N6RDFPeUJRcV9WY2dZMl9xY1ByLTVLNHdaSkZRWFROalZWNnZhWnZ3X0FNUUNrNEtH?oc=5" target="_blank" rel="noopener noreferrer">南粤清风网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ramxmYS1HVG54bEZVR2l2MS10RGgwSlU5Z05mS0xscU9NWDJRRkw4RU94d2w2WE5SY3hOREpzLS00MUtJdE83UTVVcEZHQmZlNmc5U0l3azdoNWZoUy1za3IyUElTUQ?oc=5" target="_blank" rel="noopener noreferrer">www.mrjjxw.com网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hS3dqOHpZZ2VVUDNFSnZHOU1LMzNuTXc5NXFKRHM4RVZwM3h3Xzc5RHl6WncyUTFsQnNZZ29KbWYzZi1zSU8xQUFwbERxNk9iTFhrd1hacUlPSTlBWE84MHlsNXNyQQ?oc=5" target="_blank" rel="noopener noreferrer">每日经济新闻网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">64分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">2026量子科技和产业大会在合肥开幕，应用场景加速拓展</h3>
+<p style="margin:5px 0 10px">2026量子科技和产业大会在安徽合肥开幕，量子科技和产业成果展出。大会显示量子应用场景加速拓展，科大国创等企业参展。</p>
+<div class="links">
+<span class="muted">来源：新华网、中国新闻网 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlVubDI5dlY1b1YwZUdodmRCbjlRVHVHZVlUemVUWWNXWnV6MVhEbWVGR3BaMTlXRUZ6U0dOS0RMUWRjdkFXanZBYnJoMWdkdi10SGtFTjQ5alQzWUpKUDg1Zk5VN0o0Z1NWZ1NkM2I4ajVueXp6RnJuUXd1dVp1ZEJn?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fbVdDdEZ3TGlZQldFN19STTYtQnFfVW1hNFF1c1N1bmU2YWw4dUtiNnE0b054THdwdXZuSWhmY0huWUYxZF8xUE1CZkNvNXpZWng2R3JOc1JLdlhSVEoteklQemFOMnNy?oc=5" target="_blank" rel="noopener noreferrer">中国新闻网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZ2tIUHRnUkVkbzRlLXJuTXNxd05fMjNTQWhhaHUteG1CR216LXlxbC1zVHlvYTJBM09QTkJ5d0I2VHdNLXFXT1FmaTRpR0R5ZXV0RmhHbVdZNmptMTFJQ3BkZXkzUQ?oc=5" target="_blank" rel="noopener noreferrer">东方财富网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Meta推出个人AI助手设备Muse Charm，售价299美元</h3>
+<p style="margin:5px 0 10px">Meta推出首款专为个人AI助手Muse打造的设备Muse Charm，售价299美元。该设备被定位为面向个人AI助手的硬件产品。</p>
+<div class="links">
+<span class="muted">来源：东方财富网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMVRFNGZKNDRhUHNYVnkwLVJhczllWExSU2JTby1TV1JDbnc3Yk14RHBYb0dDYkpFa2hNY3JaX1NCMlpleHdPVzFIWExsMDVFNUtwT2hpT3BqSlRwelBBWA?oc=5" target="_blank" rel="noopener noreferrer">东方财富网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中国大模型全部跌出Artificial Analysis榜单前十</h3>
+<p style="margin:5px 0 10px">截至12月8日，Artificial Analysis最新大模型综合能力排行榜前十被Anthropic、OpenAI和Google三家美国闭源模型厂商包揽，中国大模型全部跌出前十。排名最高的中国大模型MiniMax-M4智能指数为47分，材料称中美模型能力差距进一步拉大。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2113740144238923884?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2113740144238923884">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Anthropic宣布推迟训练下一代模型6周</h3>
+<p style="margin:5px 0 10px">材料称Anthropic宣布推迟训练下一代模型6周。相关讨论提到，OpenAI和Meta近期都在强调模型安全，并将此举放在中美AI竞争激烈的背景下审视。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2111655786501902711?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2111655786501902711">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">64分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">英伟达拟复产RTX 3070 Ti，仅限中国大陆销售</h3>
+<p style="margin:5px 0 10px">博板堂12月10日爆料称，英伟达已与AIC厂商协商，计划恢复RTX 3070 Ti生产并在中国大陆市场重新销售。部分品牌厂商已拿到GPU芯片，进入生产和测试阶段，预计12月下旬至2027年1月初出货；材料称英伟达此前已恢复RTX 3060的生产及供货。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114406861415903784?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114406861415903784">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI加速渗透教育行业引发影响讨论</h3>
+<p style="margin:5px 0 10px">材料提到，豆包推出教师平台并向教师免费赠送6个月会员，提问者预计其他厂商也会跟进，AI将很快在教育行业渗透。相关讨论关注这将给教育行业带来哪些影响，以及师生和家长应如何看待AI应用。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114809316142273025?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114809316142273025">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">华为Mate X8首销三天激活量破10万</h3>
+<p style="margin:5px 0 10px">材料称华为Mate X8首销三天激活量突破10万。作为对比，材料提到接近iPhone DUO首销三天12万，并接近小米18 Fold截至目前13万的销量。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114790311478280735?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114790311478280735">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="business" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-business" style="--accent:#047857">
+<h2 class="panel-title">财经·商业</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中央经济工作会议定调2027，释放扩内需与就业优先信号</h3>
+<p style="margin:5px 0 10px">中央经济工作会议释放多重政策信号，定调2027年经济工作。会议部署扩大内需、就业优先和财政政策，并强调以高质量发展促进居民增收。</p>
+<div class="links">
+<span class="muted">来源：新华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1SZnczMXM0bW1QcDR5T3BKTVExYnJoQ1BmM1pJOVI0WUJuTXZUdFdpY2djbWhuQlI2aFdTb1dUMXE3N0ZVSU9sRDlRZ200dW5VTkM5RVl6R2Z2U2J5a3R1eFlmRWdNWkdFTlZTMzFKOTBZY2wyY3Rz?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">90分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国AI投资热潮风险信号显现，数据中心融资承压</h3>
+<p style="margin:5px 0 10px">WSJ等报道警告，美国对AI的空前押注出现风险信号，AI股票遭抛售，数据中心延期和电网担忧升温。Nscale与Anthropic的数据中心因资金紧张停工，暴露出英伟达AI融资链条的薄弱环节。</p>
+<div class="links">
+<span class="muted">来源：WSJ、Fortune</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5" target="_blank" rel="noopener noreferrer">WSJ网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5" target="_blank" rel="noopener noreferrer">Fortune网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">2026年全国粮食再获丰收，总产达14446.9亿斤</h3>
+<p style="margin:5px 0 10px">2026年全国粮食产量14446.9亿斤，再获丰收，面积、单产和总产均增加。山东粮食年产5741.6万吨，江西粮食总产和单产创新高。</p>
+<div class="links">
+<span class="muted">来源：东营日报</span>
+
+  <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE53cEFyUEE3dHhyV19CVmtJcnYyUmF3QkVuU0pyTDdIM2pBZ2M0eTB5NU9PSVJRRmJvLTd5YzhuZk5yVlAzZ0JRbTFzM29lOG16c3YycW0zMWQtY21IZ2JMRGxjOWJxZ2NtSzJVUmRicw?oc=5" target="_blank" rel="noopener noreferrer">东营日报网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">66分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">蚂蚁集团加码香港前沿AI投资，关注AI出海</h3>
+<p style="margin:5px 0 10px">蚂蚁集团井贤栋表示将持续投入AI应用，让AI惠及每一个人。蚂蚁集团将加码香港前沿AI投资，香港投资推广署官员称香港是AI出海下一站。</p>
+<div class="links">
+<span class="muted">来源：South China Morning Post、新华网 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNNHFZcXlsY3FpbzRWTTRVZG9pZ2VFeVdQS01QSEU4SFZDcjFkbkE2MTdqeVhQZ0w0SFR3SjZzbTdpNVlpdURFRTAxZ2VwandWamxSVnVhemdXM0p5YUFtNk9rSFRJVmlyZ0ZzeW51Qkc4VzdQc3E4YjN4bHRHTzZoTjU1dnhhOUlzZzNZNzlpeGl4ZmhoNk9MSzBYRmJyMHFxS0N0WGFlNHYxVFljelJPdy1ncnRJdUl2R1RwV3N5Y19hLVQzVVV0b2xB0gHKAUFVX3lxTE50LUpRQWVyeUZTVGJmMkNQdFpJWFVTdlYyVkhNSkY5WERTNmhWZnpHcHZJa1NiclBkblpGcUUtcFgwMHBmRHV1LTRkLVpzYXQ0WjhNSFp1TV9fdERNQzdKN2JCWUQ0NWtVNzZiNHgxaHZSQU10M0NKWnkzVnFLNnVPdWNLRGlKMVJmTk1VdEpVYW41XzYyWXVwYlFOckxIcEZJcVZjTWZnMmhtNzRBZHVLTkVnMTVxQ3VLTVFYQ1Z3OXZyS2h2Qk83MkE?oc=5" target="_blank" rel="noopener noreferrer">South China Morning Post网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE0zSHFMWGdIaXhrV3dZWWtSUnloTmdxMmNqeWtzTDZ3dFFMM3lEUDg3azZ6RzRjVURyRmY4NUxGcTBJS3g1OHVEVk9fMWtmRlFZb3FkaE1laFZib2kxOUlSbEZkTGxqNXpjSUhIdXNad09WU01xb0wtVVVJeUo?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2ptYThLRTdiVDdkNnZEYlBmMmdTM2N2UFp1dlAtUFZXWU5lVWtDZHQ3SE1OQ1BaOEdfYV9EaWItOGo5OGhhUG00eDlSYU96aFQtMFVJQkR0dVM5VXFVaGtPdUViblQ2VDJwWDMwNXJDQjJVanFnZ0RNdkFKeEhZNVJKV19tWV9z?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">54分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">科创50调样生效，长鑫科技等5只证券调入</h3>
+<p style="margin:5px 0 10px">科创50指数样本调整于今日盘后生效，长鑫科技等5只证券调入。此次调整使半导体权重持续抬升。</p>
+<div class="links">
+<span class="muted">来源：财联社</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xNjZZeEJKb1ZYNHZkblR0VG1wWEg1SXpack1USWhySWVGNkNPd2RIRUgwbkpwUW1nYkZ5U0l4SnpEcVlsc29Zaw?oc=5" target="_blank" rel="noopener noreferrer">财联社网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">华为今年营收有望首次突破万亿元</h3>
+<p style="margin:5px 0 10px">材料称华为今年营收有望首次突破万亿元。相关内容回顾，华为在2021年左右发展略有收缩，但近几年发展突飞猛进，并围绕其快速增长原因展开讨论。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2115033746873247321?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2115033746873247321">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">国际油价单日大跌超7%，航空股集体走高</h3>
+<p style="margin:5px 0 10px">12月11日晚国际油价延续下跌，WTI原油期货跌7.14%报76.058美元/桶，布伦特原油期货跌6.77%报84.071美元/桶。油价大跌带动美股航空股集体上涨，多只航空股涨超6%。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114861969903769230?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114861969903769230">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">珠海华发债务逾期后信用债市场出现大规模抛售</h3>
+<p style="margin:5px 0 10px">材料称2026年10月末珠海华发集团出现债务逾期后，中国信用市场接连出现多起国企相关信用压力事件。AA级信用债收益率单月跳升27个基点，创下四年最大跌幅，投资者担忧风险向全市场蔓延。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114297231058794488?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114297231058794488">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">66分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">蔚来发布“最好看季报”后股价反而暴跌</h3>
+<p style="margin:5px 0 10px">材料称蔚来交出“史上最好看的季报”，但股价反而遭遇暴跌。相关报道围绕这一反差讨论背后原因，但材料未给出具体财务数据或市场解释。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112337823734960976?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112337823734960976">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">56分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">苹果糖走红后茶百道跟风上新引发员工负担争议</h3>
+<p style="margin:5px 0 10px">这个冬天苹果糖在各地走红，茶饮和连锁品牌相继上新，茶百道推出“初雪苹果糖”，书亦烧仙草“一整颗苹果糖”定价9.9元。因奶茶店开火制作苹果糖操作复杂，部分网友心疼店员，有茶百道员工称学习过程崩溃；争议后有网友称所在门店已下架，但记者查询多家门店该产品仍在售。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114986194962609072?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114986194962609072">知乎 App</a>
+  
+
+  <a href="https://www.zhihu.com/question/2113215075091857805?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2113215075091857805">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="society" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-society" style="--accent:#7c3aed">
+<h2 class="panel-title">社会·民生</h2>
+
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">中国对皖豫鄂湘黔启动低温雨雪冰冻四级应急响应</h3>
+<p style="margin:5px 0 10px">两部门对安徽、河南、湖北、湖南、贵州启动国家低温雨雪冰冻灾害四级应急响应。多地备足融雪剂、草垫麻袋和除雪机械，部署应对雨雪降温天气。</p>
+<div class="links">
+<span class="muted">来源：新华网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE03eVJUeXk2NU1KU2xsU1d0dE5abE03UFRjM082N1o3OS1oZThpd2M3MUd6MEl2OE1oLUExaW8zRGZOUjNjb29oZ3V5ajF3TFhWTHJoUDJKVjVJc2ZPYUtaVEVVQkRpbDkyQkZqRlhsNEM2WjR6Zm9XWEhCWGZNdw?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI巨头投入2亿美元缓解旧金山住房压力</h3>
+<p style="margin:5px 0 10px">AI巨头在推高旧金山租金后，投入2亿美元用于当地住房。WSJ独家报道称，这笔资金旨在缓解AI产业扩张带来的住房压力。</p>
+<div class="links">
+<span class="muted">来源：WSJ</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2NXNTNvd2VmcEphcUdBb00wRDZSb2U4RWFLZFFmZ29tMUJxbW5uMjI5STJmWVdkYWdhQnllZ0sybk1GZndpU0JGc3dNOGZMUDR6WkJGSGdPVWpwdUVJR0hnRWRBdVpfRnZXd3JJVHpycXd3OVJUa29kck0wMlpPa3VfRnJPSVRBa21jdjlCajhtVzZzTTRLQUY4QXVjblFqR21IVE5rRVdWSUp4cEVGNlNPM3ZZTW9INnc?oc=5" target="_blank" rel="noopener noreferrer">WSJ网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">55分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">专家警告AI玩具安全风险</h3>
+<p style="margin:5px 0 10px">专家在假期前警告AI玩具存在风险。华盛顿邮报报道关注AI玩具的安全与隐私问题。</p>
+<div class="links">
+<span class="muted">来源：The Washington Post</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5" target="_blank" rel="noopener noreferrer">The Washington Post网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">52分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI聊天机器人或对进食障碍患者给出危险建议</h3>
+<p style="margin:5px 0 10px">NPR报道，进食障碍患者转向AI聊天机器人时，可能得到“病态选择”建议。报道关注AI聊天机器人在健康咨询场景中的风险。</p>
+<div class="links">
+<span class="muted">来源：NPR</span>
+
+  <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWpGRUVzQXZhQzRLa0ZkYUU1RmY4ZVVjUnl3cFJlT2dVdTM2SkVQLVVTUk40cjhweDBDLWhYbjZGWVEzbm15OU5ibng4T2RWTFE4Y25PeU95RmIxWkpyY21sRXZlOHlZS1VoMDJKRUFXZHd0Y3AyLUM4N1F6bUxrZ1RHUmdmd2VXX3JUVGk5cXdGaEZma0E?oc=5" target="_blank" rel="noopener noreferrer">NPR网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">国家电网招考撞题被通报，警方介入并将重考</h3>
+<p style="margin:5px 0 10px">12月12日，国家电网有限公司在官网通报招考撞题，表示已报案并将重新组织电工类招考。武汉市东湖新技术开发区公安分局同日通报国家电网考试试题疑似泄题。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2115142214062041061?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2115142214062041061">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">陕西职校女生宿舍遭多人殴打，7人被治安拘留</h3>
+<p style="margin:5px 0 10px">网传视频显示，陕西某职业技术学院女生宿舍内一名女生遭多人轮番拽头发、扇耳光、踢打，并被要求多次道歉。延安市公安局宝塔分局12月12日通报，事件发生于11月1日，李某某等7名同学实施打骂、侮辱并录制视频，7人已被治安拘留。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114996944825275542?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114996944825275542">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">73分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">电影《狂徒末路》被指伪造公章违规调用警力</h3>
+<p style="margin:5px 0 10px">公安部新闻传媒中心声明称，电影《狂徒末路》剧组打着我中心名义，持虚假文件违规调用警力，相关公章系伪造。该中心表示从未制作、签发该文件，也不是该影片指导单位，从未参与该影片摄制工作。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2115084253331583247?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2115084253331583247">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">63分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">烟台科技学院外聘教师与学生互扇巴掌后被解约</h3>
+<p style="margin:5px 0 10px">12月8日，烟台科技学院人事处发布说明称，外聘教师姜秋鸿12月2日晚讲授《生理与心理健康教育》课程维持课堂秩序时言行不当、简单粗暴，与学生发生冲突，严重违反学校规定。学校于12月3日起停止其一切教学活动，12月7日起解除劳务合同。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2114343212479529223?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2114343212479529223">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">50分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">泰山挑山工合力抬1.5吨变压器上山引关注</h3>
+<p style="margin:5px 0 10px">大象新闻12月4日报道，视频显示泰山陡峭石阶上，几十名挑山工合力抬着一台变压器向上行进，游客纷纷停下拍摄。泰山景区管委会工作人员提到，11月23日至12月11日，中天门至南天门相关路段有运输作业。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2112185248595366780?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2112185248595366780">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<p class="muted" style="margin:26px 0 0;font-size:13px">内容由自动化程序整理，重要信息请以原始报道为准。知乎 App 链接无法打开时，请使用旁边的网页版链接。</p>
+</main>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+  const ids = new Set(panels.map(panel => panel.id));
+  function activate(id, updateHash = false) {
+    if (!ids.has(id)) id = tabs[0].dataset.tab;
+    tabs.forEach(tab => {
+      const active = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
+    if (updateHash) history.pushState(null, '', `#${id}`);
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activate(tab.dataset.tab, true));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 :
+        (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[next].focus();
+      activate(tabs[next].dataset.tab, true);
+    });
+  });
+  addEventListener('hashchange', () => activate(location.hash.slice(1)));
+  addEventListener('popstate', () => activate(location.hash.slice(1)));
+  activate(location.hash.slice(1));
+})();
+</script>
+</body></html>
