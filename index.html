@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#e9edf3;color:#20242c;font:15px/1.7 Arial,'PingFang SC',sans-serif}
+a{color:#1459a6}
+.shell{width:min(920px,calc(100% - 20px));margin:18px auto;padding:28px;background:#f9fafc;border-radius:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;position:sticky;top:0;
+  z-index:10;background:#f9fafc}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 15px;background:#dce5f0;color:#25405f;
+  font:700 14px/1.2 inherit;cursor:pointer}
+.tab:hover{background:#cbdced}
+.tab[aria-selected="true"]{background:#1769e0;color:#fff;box-shadow:0 4px 12px rgba(23,105,224,.25)}
+.tab:focus-visible{outline:3px solid #80b7ff;outline-offset:2px}
+.js .tab-panel{display:none}
+.js .tab-panel.active{display:block}
+.panel-title{margin:20px 0 2px;border-left:5px solid var(--accent);padding-left:10px;font-size:21px}
+.item{border-top:1px solid #d9dee7;padding:18px 0}
+.score{display:inline-block;background:#dce9f8;color:#123f72;border-radius:12px;padding:1px 9px;margin-right:8px}
+.muted{color:#5e6877}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.6}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+@media (max-width:600px){.shell{width:100%;margin:0;padding:20px 15px;border-radius:0}.tabs{margin:0 -15px;padding:4px 15px 12px}}
+@media (prefers-color-scheme:dark){
+  body{background:#10141b;color:#edf1f7}.shell,.tabs{background:#1b212b}.muted{color:#b9c2cf}
+  .item{border-color:#394453}a{color:#8fc5ff}.tab{background:#263b53;color:#d9ebff}
+  .tab[aria-selected="true"]{background:#287dcc;color:#fff}.score{background:#263b53;color:#d9ebff}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+<h1 style="margin:0 0 4px;font-size:28px;line-height:1.3">每日简报</h1>
+<div class="muted" style="margin-bottom:20px">2026-12-19 09:14 · 最近24小时</div>
+<div class="tabs" role="tablist" aria-label="简报分类">
+
+  <button class="tab" type="button" role="tab" id="tab-highlights"
+    aria-controls="highlights" aria-selected="true"
+    tabindex="0" data-tab="highlights">今日重点 <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-politics"
+    aria-controls="politics" aria-selected="false"
+    tabindex="-1" data-tab="politics">时政·国际 <span aria-hidden="true">6</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-tech"
+    aria-controls="tech" aria-selected="false"
+    tabindex="-1" data-tab="tech">科技·AI <span aria-hidden="true">11</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-business"
+    aria-controls="business" aria-selected="false"
+    tabindex="-1" data-tab="business">财经·商业 <span aria-hidden="true">5</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-society"
+    aria-controls="society" aria-selected="false"
+    tabindex="-1" data-tab="society">社会·民生 <span aria-hidden="true">9</span></button>
+
+</div>
+
+<section id="highlights" class="tab-panel active" role="tabpanel"
+  aria-labelledby="tab-highlights" style="--accent:#ca8a04">
+<h2 class="panel-title">今日重点</h2>
+
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">多伦多大学披露安卓版微信零点击远程代码执行漏洞</h3>
+<p style="margin:5px 0 10px">多伦多大学公民实验室12月17日发布报告，披露一起针对安卓版微信的零点击远程代码执行漏洞，涉及以色列商业间谍软件公司Candiru。报告称，攻击者只需发送特制好友申请，受害者无需同意、无需点击链接，正常打开微信即可能触发恶意代码执行。该攻击涉及6个漏洞，横跨微信服务端、Android客户端、SQLCipher数据库及微信自研XWeb内核，其中一个第三方组件漏洞早已存在。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117254855265993985?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117254855265993985">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">菲律宾副总统莎拉·杜特尔特遭弹劾并被禁任公职</h3>
+<p style="margin:5px 0 10px">多家媒体报道，菲律宾副总统莎拉·杜特尔特遭弹劾并被禁止继续担任公职，2028年总统大选格局因此骤变。杜特尔特之女在遭罢免后首次公开现身，并就弹劾案表态，相关报道还提及杜特尔特家族方面的反应。</p>
+<div class="links">
+<span class="muted">来源：财新</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFAyODFiVlFrUkpCOTdZZWRJV0Y0d1NscU9SRjkyUHpsc0xxV0Jqd293UjlfMVlhUTVFZF81U3hzU1BodERnWUdTV2RmX0k1V2h3bEwyQ3lSbExYWF95SHhLZkJJX0tkRlRoYnc?oc=5" target="_blank" rel="noopener noreferrer">财新网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">三部门联合调查组公布“尊界V800事件”调查结果</h3>
+<p style="margin:5px 0 10px">工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布“尊界V800事件”调查结果。调查组赴涉事企业现场核查，封存抽取样车和制动踏板总成样件，调取文档、视频、数据和模型，并委托专业机构开展物证鉴定、理化检测、仿真分析与试验验证。经调查，认定问题源于制动踏板总成支架结构强度设计问题导致断裂。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117545128818765993?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117545128818765993">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">83分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美股连涨三日，Anthropic市值首破2万亿美元</h3>
+<p style="margin:5px 0 10px">美股三大指数均上涨超1%，实现连续第三日上涨，“科技七巨头”全线上涨，纳斯达克脱离回调区间，创2025年4月以来最佳三日表现。AI公司Anthropic大涨约12.78%，市值首次突破2万亿美元。与此同时，存储芯片股大幅下跌，美光科技跌超6%，拖累芯片板块表现。</p>
+<div class="links">
+<span class="muted">来源：凤凰网、中国基金报 等7个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jRm16dkY0YmRNRHhBX2xSa0JDaVVLVnEweDFTMzA4bnpVeEFnVC1JdDE1YnlISi1UMnFLQjliRVlKajVENFhJdkRwaXd4SnFi?oc=5" target="_blank" rel="noopener noreferrer">凤凰网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9jNUZKTVdrUDd0R04zRDdtX2wwQWlhb0VKaUc1RjVNQ2NrYmlwNEhUY0N1bzVvUmE4WndrYUJJRVJ0QlJXbTd1VGJqaW9wT3J4b0xaODlWczVGZFFMTnl5MXg4ZlRJdnNVZWNwWWhibURIUXNBN0VDU2FR?oc=5" target="_blank" rel="noopener noreferrer">中国基金报网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGlOZDV0Wkl4Tkw3T2lDSGRDTVFPXzNGQVhLRjZ2VmNRRERqWG4tVWJXNG5CWllmY2dIUHgzQ2s2MjJrUW9KZnd3VmkxNWlWT0hucDNoelZDTEJsRHUtWnNwRDgyYmFrcjlXeVF1SVl0Q090SmV0dFFYaW5kYWtCaExfcVhiZlY5eXI5cQ?oc=5" target="_blank" rel="noopener noreferrer">21财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BCanZLRTN3bExpUWpMQlM0Vnp3UjhJLWdJaDd3Y1hIVEpMUDMzOFJ1dHBqdE5PaHRZYjNDWW9CS3AxU1ZMcjZsWG56aC1PeGhhaXJxTjg3VkRpMnlxRHlRYll2SXN0TW56TU9XTF9pUko1UUFIUXVBWW9keHlrY3NNYTMxZ2NHaUV6Zg?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5" target="_blank" rel="noopener noreferrer">WSJ网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5" target="_blank" rel="noopener noreferrer">MarketWatch网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Google DeepMind发布新通用模型Gemini Helium</h3>
+<p style="margin:5px 0 10px">Google DeepMind于12月18日发布新通用模型Gemini Helium。据模型卡描述，该模型具备统一100万令牌上下文窗口、五个可配置思维级别，默认启用自动视频处理，可处理大量工作负载、并行子代理与复杂日常任务。讨论称其价格细项与Hydrogen相同，同时网页端旧模型已下线。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117404159565620833?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117404159565620833">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">特朗普称希望解雇美联储理事丽莎·库克</h3>
+<p style="margin:5px 0 10px">特朗普公开表示希望解雇美联储理事丽莎·库克，相关报道称Hassett正准备一份报告。CNBC报道称司法部并未针对库克立案，事件焦点由此从法院转向白宫。多家美国主流媒体持续跟进此事的法律与政治进展。</p>
+<div class="links">
+<span class="muted">来源：The Washington Post</span>
+
+  <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5" target="_blank" rel="noopener noreferrer">The Washington Post网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">联合国安理会批准黎巴嫩维和部队分阶段撤离</h3>
+<p style="margin:5px 0 10px">联合国安理会批准了黎巴嫩维和部队（UNIFIL）分阶段撤离的条件，这支已存在近50年的维和力量将在未来一年内逐步缩减。黎巴嫩方面对联合国决议表示谨慎欢迎。同期还有报道称，以方计划给哈马斯4个月时间解除武装，否则将面临新一轮军事行动。</p>
+<div class="links">
+<span class="muted">来源：AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">FT调查谷歌AI人事地震：布林回归主政、多位元老出走</h3>
+<p style="margin:5px 0 10px">英国《金融时报》12月17日发表深度调查《Sergey Brin&#39;s remaking of Google》，披露谷歌AI部门今年一系列人事变动背后，联合创始人谢尔盖·布林正成为公司AI战略关键决策者，部分算力分配决策连CEO皮查伊事先也不知情。报道称谷歌曾以27亿美元交易请回的Transformer作者Noam Shazeer在一次算力重新分配后辞职，随后加入OpenAI；效力谷歌27年的Jeff Dean所负责的架构团队也被拆散。讨论关注人事动荡与Gemini能力提升并存的现象。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117209904180207647?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117209904180207647">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">75分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">习近平主席以三个“始终有利于”标定人工智能发展方向</h3>
+<p style="margin:5px 0 10px">中国网报道称，习近平主席以三个“始终有利于”为人工智能发展标定前进方向。该表述被视为中国在人工智能发展与治理上的重要政策信号。</p>
+<div class="links">
+<span class="muted">来源：中国网新闻中心</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QTg3YURTMTBkQXpMRFEyekNZUFFzMlotQTQ1NFNTN1NlNGNqQVVEbjUzWEVPdU5HZjJicFBJQVozNU5UNjVjLUNWdko0WnV3UTRVN1F6RlNnbWZBQjE2UnlQSE5BRU90U1lv?oc=5" target="_blank" rel="noopener noreferrer">中国网新闻中心网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">73分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">2027年考研报名347万人，多所985高校出现本研倒挂</h3>
+<p style="margin:5px 0 10px">2027年全国硕士研究生招生初试于12月19日至20日开考，报名人数为347万。教育部近日印发通知，要求稳定扩大升学招录规模、扩大硕士研究生招生规模，并部署专升本与第二学士学位招录时间表。同期讨论指出，大多数985高校已出现本研倒挂，高校人才培养结构正在发生变化。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116174022149009535?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116174022149009535">知乎 App</a>
+  
+
+  <a href="https://www.zhihu.com/question/2117358192044926339?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117358192044926339">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="politics" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-politics" style="--accent:#c2410c">
+<h2 class="panel-title">时政·国际</h2>
+
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">菲律宾副总统莎拉·杜特尔特遭弹劾并被禁任公职</h3>
+<p style="margin:5px 0 10px">多家媒体报道，菲律宾副总统莎拉·杜特尔特遭弹劾并被禁止继续担任公职，2028年总统大选格局因此骤变。杜特尔特之女在遭罢免后首次公开现身，并就弹劾案表态，相关报道还提及杜特尔特家族方面的反应。</p>
+<div class="links">
+<span class="muted">来源：财新</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFAyODFiVlFrUkpCOTdZZWRJV0Y0d1NscU9SRjkyUHpsc0xxV0Jqd293UjlfMVlhUTVFZF81U3hzU1BodERnWUdTV2RmX0k1V2h3bEwyQ3lSbExYWF95SHhLZkJJX0tkRlRoYnc?oc=5" target="_blank" rel="noopener noreferrer">财新网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">联合国安理会批准黎巴嫩维和部队分阶段撤离</h3>
+<p style="margin:5px 0 10px">联合国安理会批准了黎巴嫩维和部队（UNIFIL）分阶段撤离的条件，这支已存在近50年的维和力量将在未来一年内逐步缩减。黎巴嫩方面对联合国决议表示谨慎欢迎。同期还有报道称，以方计划给哈马斯4个月时间解除武装，否则将面临新一轮军事行动。</p>
+<div class="links">
+<span class="muted">来源：AP News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5" target="_blank" rel="noopener noreferrer">AP News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">75分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">习近平主席以三个“始终有利于”标定人工智能发展方向</h3>
+<p style="margin:5px 0 10px">中国网报道称，习近平主席以三个“始终有利于”为人工智能发展标定前进方向。该表述被视为中国在人工智能发展与治理上的重要政策信号。</p>
+<div class="links">
+<span class="muted">来源：中国网新闻中心</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QTg3YURTMTBkQXpMRFEyekNZUFFzMlotQTQ1NFNTN1NlNGNqQVVEbjUzWEVPdU5HZjJicFBJQVozNU5UNjVjLUNWdko0WnV3UTRVN1F6RlNnbWZBQjE2UnlQSE5BRU90U1lv?oc=5" target="_blank" rel="noopener noreferrer">中国网新闻中心网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">72分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">枪杀美国医保巨头高管的案犯被判刑35年5个月</h3>
+<p style="margin:5px 0 10px">美国联邦法院判处枪杀联合健康保险首席执行官的路易吉·曼吉奥内35年零5个月监禁。曼吉奥内本人在案后表示“说我是英雄的，本末倒置了”。该案因涉及美国医保体系争议长期引发广泛讨论。</p>
+<div class="links">
+<span class="muted">来源：观察者网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1pLWstXzRoSmhrR3F3Z2N4Ni1pWmFNZDFWWmlBTnVqZmtLdzdfTVFZRkdpS19vVlFEQUUweFVtMUwxLUV5U0dZMmNUSUFWZkV4RWVYbFpjVEc0NnprX1Utdld0WnFjWkpGU2xKVVVMSHktMUE?oc=5" target="_blank" rel="noopener noreferrer">观察者网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">68分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">朝鲜劳动党第九届中央委员会第三次扩大全会召开</h3>
+<p style="margin:5px 0 10px">朝鲜劳动党第九届中央委员会第三次扩大全会召开，由金正恩主持。会议相关信息由中国新闻网披露。</p>
+<div class="links">
+<span class="muted">来源：中国新闻网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WcGhHN1h0d1NueXE0d0VmQ1dqdW9hSzctcnE2b1B2b0padUZBVVlhcGlPOFdrUmVTdTR1OTdxRnNydWMtUlRHZk9UTFRVd1I1UlZlZllVMENxd3lUa0lDajFrZWl4a29N?oc=5" target="_blank" rel="noopener noreferrer">中国新闻网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">75分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">ISC 2027被指静默移除所有入围中国大陆高校队伍</h3>
+<p style="margin:5px 0 10px">知乎提问指出，ISC 2027国际超算竞赛主办方在未说明的情况下移除了所有入围的中国大陆高校队伍。相关讨论附有致ISC高性能计算大会与HPC-AI咨询委员会的公开信链接。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116569673982657921?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116569673982657921">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="tech" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-tech" style="--accent:#2563eb">
+<h2 class="panel-title">科技·AI</h2>
+
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI攻破加密风险升温：中国研究称取得突破，微软提前抗量子部署期限</h3>
+<p style="margin:5px 0 10px">《华尔街日报》中文网报道称，中国研究人员表示借助人工智能取得突破，引发了对现有加密体系安全的担忧，相关讨论集中在AI是否会加速加密算法被攻破的进程。与此同时，报道称人工智能加剧了加密系统失守的风险，微软再次提前抗量子加密的部署期限，目标在2027年底完成。</p>
+<div class="links">
+<span class="muted">来源：华尔街日报中文网、证券之星</span>
+
+  <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQclRKd0JIbkpwcWRvbkVGSXpicFVnV25pdEtQREZBTUdySGczZnlhMGlZd05nblRxbGJDVjV3djh2LTVtcExzMXRKMlVjNmJMWkVJeXpDSjVfN21XZ1lXbG02RG95a3RpWFlXU3YwTk1KYlA3bVBwN3VLekFjUE9ZSmk2RjVtOHExVHpUeTJycTlsT0xFSGlyWUhlQk5MVEw1dGFwRGFLalc0ZmI0?oc=5" target="_blank" rel="noopener noreferrer">华尔街日报中文网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFByb0V3QVFLTmtCZDJOMmhHMFhmczhNRHU1b0dPdTBrTlFsdk5OMlJqTmgyRlpoeGtNRGg1SVFRY1N4MnJ3LTBXTmdVWVdITXhhT1BubmJKb1E3MmU0M3ZrZA?oc=5" target="_blank" rel="noopener noreferrer">证券之星网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">66分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">谷歌DeepMind研究员辞职，呼吁立即放缓AI开发</h3>
+<p style="margin:5px 0 10px">谷歌DeepMind研究员Neel Nanda在《卫报》撰文宣布辞职，并呼吁必须立刻放缓人工智能开发。该表态来自头部AI实验室内部研究人员。</p>
+<div class="links">
+<span class="muted">来源：The Guardian</span>
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5" target="_blank" rel="noopener noreferrer">The Guardian网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">64分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">FAA吹哨人称AI空中交通管理系统危及公众安全</h3>
+<p style="margin:5px 0 10px">有吹哨人指控美国联邦航空管理局采用的AI空中交通管理系统对公众安全构成风险。相关报道由UPI发布。</p>
+<div class="links">
+<span class="muted">来源：upi</span>
+
+  <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlNCdGJEdE9hU01aWTE5ZHBneGtjWFBMNG54bEw1eThISVMwcWo2S0tTQzlSV3BwUHdkQWxkQV9DcnVSN1lmbDU3ZkIxUEpXWmZldVVlUHVNdmVINTN5cklpS21EU0M4RVVpRHViRWVoUWJfQV9XZW5WUnd3dGZaYW90X1I3SFduemd3Rjljai1Xa0HSAZgBQVVfeXFMTzB4V1IweHV1NXpRQzJfTlcwaXlneW5LTXJLckhwZ1BfSXc0ODNHT2hMSkl5WEUxS1VwempwSjVVc3hXZFR1OXBzTTZXS0tWdkdzNDBiN2xYVHVUdHpJbzd5UXVyN1RMY0t0cXE5Wi14MjFOYmMzcGRPSXJZZFhhZXhEZzZDV0toZEVuZGVlSWdGMnFxenRNRHo?oc=5" target="_blank" rel="noopener noreferrer">upi网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI催生论文数量激增，多家学术期刊被迫暂停投稿</h3>
+<p style="margin:5px 0 10px">报道称，人工智能带来论文数量激增（“论文通胀”），多家学术期刊被迫暂停接收投稿。此举反映出学术出版体系正面临AI生成内容带来的压力。</p>
+<div class="links">
+<span class="muted">来源：新浪网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9INFd6MVZRemNkbGpYU3g1eTh6VFV1WVBvbmxBV2NmTm9qalVBZXRpQi1Vb1lienZBTTNVQ2Z0bl9RbUZfejIwTmZ5OHZfVEdabDBFYl82aXFnbzJYX3Q2S2dKbThQYm9KcUxrcWV5Z0VYQmYyTzA1eXRhYXR6NUU?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">56分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">EFF呼吁谷歌允许用户关闭搜索中的AI功能</h3>
+<p style="margin:5px 0 10px">电子前哨基金会（EFF）呼吁谷歌让所有人都能关闭搜索结果中的人工智能功能。该组织同时推出了一款用于移除AI内容的浏览器扩展程序。</p>
+<div class="links">
+<span class="muted">来源：TechCrunch</span>
+
+  <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5" target="_blank" rel="noopener noreferrer">TechCrunch网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">54分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">端侧AI再迎政策支持，机构看好智能终端新篇章</h3>
+<p style="margin:5px 0 10px">报道称，端侧人工智能再迎政策“东风”，机构看好智能终端由此开启新篇章。相关分析同时列出相关受益标的。</p>
+<div class="links">
+<span class="muted">来源：新浪网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPWFZHdkU5VWtZTGYyeHdFeThtSEJhQjZjUVJ5RlVVTU1HLUVoN1N3YmJNa2dlZzZ2T0hkMzB6Q2h3ejFnancwVGNSdlo5RGFLbHJzTHFlVzdCQ0dCTjNhTHFHbXQxTnFWOVpDTjlnNk1Ga2hvTE1YZHJKMnJIQWl2WkNB?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">88分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">多伦多大学披露安卓版微信零点击远程代码执行漏洞</h3>
+<p style="margin:5px 0 10px">多伦多大学公民实验室12月17日发布报告，披露一起针对安卓版微信的零点击远程代码执行漏洞，涉及以色列商业间谍软件公司Candiru。报告称，攻击者只需发送特制好友申请，受害者无需同意、无需点击链接，正常打开微信即可能触发恶意代码执行。该攻击涉及6个漏洞，横跨微信服务端、Android客户端、SQLCipher数据库及微信自研XWeb内核，其中一个第三方组件漏洞早已存在。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117254855265993985?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117254855265993985">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Google DeepMind发布新通用模型Gemini Helium</h3>
+<p style="margin:5px 0 10px">Google DeepMind于12月18日发布新通用模型Gemini Helium。据模型卡描述，该模型具备统一100万令牌上下文窗口、五个可配置思维级别，默认启用自动视频处理，可处理大量工作负载、并行子代理与复杂日常任务。讨论称其价格细项与Hydrogen相同，同时网页端旧模型已下线。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117404159565620833?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117404159565620833">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">FT调查谷歌AI人事地震：布林回归主政、多位元老出走</h3>
+<p style="margin:5px 0 10px">英国《金融时报》12月17日发表深度调查《Sergey Brin&#39;s remaking of Google》，披露谷歌AI部门今年一系列人事变动背后，联合创始人谢尔盖·布林正成为公司AI战略关键决策者，部分算力分配决策连CEO皮查伊事先也不知情。报道称谷歌曾以27亿美元交易请回的Transformer作者Noam Shazeer在一次算力重新分配后辞职，随后加入OpenAI；效力谷歌27年的Jeff Dean所负责的架构团队也被拆散。讨论关注人事动荡与Gemini能力提升并存的现象。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117209904180207647?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117209904180207647">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">57分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI新数学工具“算术张量几何”引发数学界关注</h3>
+<p style="margin:5px 0 10px">有讨论称OpenAI提出名为“算术张量几何”的新数学工具，并由此推测其对数学研究的潜在贡献。相关提问进一步讨论这是否会影响未来菲尔兹奖的归属。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116265796653545099?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116265796653545099">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">56分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">蔡浩宇AI新游《群星低语》宣布停服</h3>
+<p style="margin:5px 0 10px">公告显示，蔡浩宇的AI游戏《Whispers from the Star》（《群星低语》）因公司政策调整，将于2026年12月24日0时（UTC+8）永久停服，12月23日为最后运营日。公告同时更新了此前《Building What Comes Next》中关于游戏将继续开放的说明，并表示以本次公告为准。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116871722620277259?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116871722620277259">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="business" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-business" style="--accent:#047857">
+<h2 class="panel-title">财经·商业</h2>
+
+
+<article class="item">
+<div><span class="score">83分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美股连涨三日，Anthropic市值首破2万亿美元</h3>
+<p style="margin:5px 0 10px">美股三大指数均上涨超1%，实现连续第三日上涨，“科技七巨头”全线上涨，纳斯达克脱离回调区间，创2025年4月以来最佳三日表现。AI公司Anthropic大涨约12.78%，市值首次突破2万亿美元。与此同时，存储芯片股大幅下跌，美光科技跌超6%，拖累芯片板块表现。</p>
+<div class="links">
+<span class="muted">来源：凤凰网、中国基金报 等7个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jRm16dkY0YmRNRHhBX2xSa0JDaVVLVnEweDFTMzA4bnpVeEFnVC1JdDE1YnlISi1UMnFLQjliRVlKajVENFhJdkRwaXd4SnFi?oc=5" target="_blank" rel="noopener noreferrer">凤凰网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9jNUZKTVdrUDd0R04zRDdtX2wwQWlhb0VKaUc1RjVNQ2NrYmlwNEhUY0N1bzVvUmE4WndrYUJJRVJ0QlJXbTd1VGJqaW9wT3J4b0xaODlWczVGZFFMTnl5MXg4ZlRJdnNVZWNwWWhibURIUXNBN0VDU2FR?oc=5" target="_blank" rel="noopener noreferrer">中国基金报网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGlOZDV0Wkl4Tkw3T2lDSGRDTVFPXzNGQVhLRjZ2VmNRRERqWG4tVWJXNG5CWllmY2dIUHgzQ2s2MjJrUW9KZnd3VmkxNWlWT0hucDNoelZDTEJsRHUtWnNwRDgyYmFrcjlXeVF1SVl0Q090SmV0dFFYaW5kYWtCaExfcVhiZlY5eXI5cQ?oc=5" target="_blank" rel="noopener noreferrer">21财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BCanZLRTN3bExpUWpMQlM0Vnp3UjhJLWdJaDd3Y1hIVEpMUDMzOFJ1dHBqdE5PaHRZYjNDWW9CS3AxU1ZMcjZsWG56aC1PeGhhaXJxTjg3VkRpMnlxRHlRYll2SXN0TW56TU9XTF9pUko1UUFIUXVBWW9keHlrY3NNYTMxZ2NHaUV6Zg?oc=5" target="_blank" rel="noopener noreferrer">Sohu网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5" target="_blank" rel="noopener noreferrer">WSJ网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5" target="_blank" rel="noopener noreferrer">MarketWatch网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">特朗普称希望解雇美联储理事丽莎·库克</h3>
+<p style="margin:5px 0 10px">特朗普公开表示希望解雇美联储理事丽莎·库克，相关报道称Hassett正准备一份报告。CNBC报道称司法部并未针对库克立案，事件焦点由此从法院转向白宫。多家美国主流媒体持续跟进此事的法律与政治进展。</p>
+<div class="links">
+<span class="muted">来源：The Washington Post</span>
+
+  <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5" target="_blank" rel="noopener noreferrer">The Washington Post网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">61分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">宇树科技募集60亿元却将35亿元用于理财</h3>
+<p style="margin:5px 0 10px">报道称宇树科技募集资金60亿元，其中35亿元用于购买理财产品，引发外界对其“到底缺不缺钱”的质疑。该资金安排与公司融资规模形成对比，引起市场讨论。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn</span>
+
+  <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE05d2k3UXlad2hlcVV6VlNGS2x3WEwzcG1oanN5SjBYUUV6czdDWXF1RnR0YldRQ3FsYmZLem4xYjVlZWRLOWtEeHBray1Ya2YtZDgtRm1tX3g0cnBEQm55N2FsREwzSEFsRmtsWThUeHNPZw?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">55分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI金融发展与安全边界引发讨论：失控AI代理或威胁账户资金</h3>
+<p style="margin:5px 0 10px">MarketWatch刊文讨论失控的AI代理是否可能清空用户的银行账户与毕生积蓄。国内媒体亦围绕AI金融如何兼顾发展与安全展开探讨，大湾区交易所科技大会则提出推动构建安全可信的AI能力体系。相关讨论均聚焦于AI在金融场景中的风险控制与制度约束。</p>
+<div class="links">
+<span class="muted">来源：MarketWatch、证券之星</span>
+
+  <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5" target="_blank" rel="noopener noreferrer">MarketWatch网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqYUlKTl94WnMxY0ZlbUhCWTBKa2J2ckIyZ0l0NWg0Y29RelhuQzFIXy1McjZrcVMyVnNETFZOME1Ra1VqWkFrbDl2Rnk2MkdMNk5yRUJJWk9wdF9tQ0RZSQ?oc=5" target="_blank" rel="noopener noreferrer">证券之星网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE03MFFFYUZTNDhYRnV6RVpnTmNWM3RJel9FaWctUGZKTzlWckt4NjVldmo3Q3hDdkpPV3d0b0xEU21jTHI5cF9kR1BVVVptRTVvVk02QWl1dmdjQ0ZjNGpqQ2N3?oc=5" target="_blank" rel="noopener noreferrer">证券之星网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">52分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">泡泡玛特IP星星人成为羊年春晚吉祥物</h3>
+<p style="margin:5px 0 10px">12月17日，中央广播电视总台在京举办2027年“大春晚季”版权文创合作暨羊年春晚吉祥物发布活动，正式发布吉祥物“美绵绵、祥绵绵、善绵绵”。泡泡玛特旗下IP星星人首次成为春晚官方吉祥物，化身“善绵绵”。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116991731673720515?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116991731673720515">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="society" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-society" style="--accent:#7c3aed">
+<h2 class="panel-title">社会·民生</h2>
+
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">冰冻黄色预警发布，湖南、贵州、湖北等地迎低温雨雪</h3>
+<p style="margin:5px 0 10px">气象部门发布冰冻黄色预警，贵州东南部、湖南南部等地部分地区出现冻雨或冰粒。湖北多地从小雨雪转为大雪到暴雪，进入最强降雪时段。湖南出动5.5万人次参与除冰抢险，多地多措并举保畅通、保供应、保民生。</p>
+<div class="links">
+<span class="muted">来源：湖南省人民政府、北京日报</span>
+
+  <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBObUlqSXppNjBLTDdQelJ5ZmNqVE91WDBiUmxYbHhfRmxCWnRQTThhUk8zdVhNc0tnclhiM01LeUlFY0MyaUI1SWIyX3ZYTWtxV2hrYjZJMGo3ZEt0Z19aQmlvU0NBU3ROaWV6ZTR3ZzRueXduQVNoM1BxNA?oc=5" target="_blank" rel="noopener noreferrer">湖南省人民政府网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lWDBKY3c5TDJnLS12Zy1HUnFCXzg2dktfNFlURmNBU3dTVWNEazNrNjZ1aTJKN2JLNVJBNVFabV9ESVhwcWlPTkxsd19TZkJvM0hlRUdDa1VYeUp0MDM1eUR6WWcxaWdZNEIzamk5eTFwNHJ1TWgwUkIzdWdxOQ?oc=5" target="_blank" rel="noopener noreferrer">北京日报网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">全国铁路发送旅客45亿人次</h3>
+<p style="margin:5px 0 10px">人民网财经报道，全国铁路发送旅客45亿人次。该数据反映铁路客运规模持续处于高位。</p>
+<div class="links">
+<span class="muted">来源：人民网财经</span>
+
+  <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTXZoc3gtcEc5WTZ2UEFzN1VnYzdndXE2UVRWcDZuYllYSkhpWU5ZVzFRWHNGMUZVb3kzdzBxaGZPR0tqZDRPMDk1RThmaHlJaTFtRXJGdEloZE1faGswMW1pdmE0NE1NWEEyY3V3?oc=5" target="_blank" rel="noopener noreferrer">人民网财经网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">凯撒医疗护士拟在加州医院假日期间罢工，争议涉及AI使用</h3>
+<p style="margin:5px 0 10px">凯撒医疗（Kaiser）护士计划在加州多家医院、包括湾区医院于假日期间举行罢工。报道称，罢工原因之一涉及人工智能的使用。</p>
+<div class="links">
+<span class="muted">来源：San Francisco Chronicle</span>
+
+  <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmk3QnJ6NWUwaVViVU1vakw5NlNmUEtQcnVKRGlzaWdaR2FrQlliYXloWnlkZXRwVTQ4Si01MTBFTjBhUm9DSGJ3djRtTjlQUzBSc2R2M3BHZWFQVEpjb3dEWmYtazhQVTFOLVo3cHhJbi1kUkp5Yko2V0F3R3RXV2ZyVnhCQQ?oc=5" target="_blank" rel="noopener noreferrer">San Francisco Chronicle网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">57分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">知名酒企承诺不因AI减员，实行每周4.5天工作制并全员涨薪</h3>
+<p style="margin:5px 0 10px">报道称，一家知名酒企承诺不会因人工智能应用而裁员，同时实行每周4.5天工作制，并向全员年度涨薪6000元。该承诺在AI替代就业担忧升温的背景下受到关注。</p>
+<div class="links">
+<span class="muted">来源：观察者网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yRkxoRmZ0cGVxa3hTRkJ3QmNvRkJPdVU0NkIzYlVCZmtpdWlrU2lrTC1Hcy1QME9ibnBIcmZwaWRmNEkwMmZCUWJoNUwtbDB1WS1wZVMxNzhOckh3akxob09hUUxudw?oc=5" target="_blank" rel="noopener noreferrer">观察者网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">84分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">三部门联合调查组公布“尊界V800事件”调查结果</h3>
+<p style="margin:5px 0 10px">工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布“尊界V800事件”调查结果。调查组赴涉事企业现场核查，封存抽取样车和制动踏板总成样件，调取文档、视频、数据和模型，并委托专业机构开展物证鉴定、理化检测、仿真分析与试验验证。经调查，认定问题源于制动踏板总成支架结构强度设计问题导致断裂。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117545128818765993?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117545128818765993">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">73分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">2027年考研报名347万人，多所985高校出现本研倒挂</h3>
+<p style="margin:5px 0 10px">2027年全国硕士研究生招生初试于12月19日至20日开考，报名人数为347万。教育部近日印发通知，要求稳定扩大升学招录规模、扩大硕士研究生招生规模，并部署专升本与第二学士学位招录时间表。同期讨论指出，大多数985高校已出现本研倒挂，高校人才培养结构正在发生变化。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116174022149009535?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116174022149009535">知乎 App</a>
+  
+
+  <a href="https://www.zhihu.com/question/2117358192044926339?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117358192044926339">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">67分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">南京地铁机场线列车弓网打火，乘客破窗疏散</h3>
+<p style="margin:5px 0 10px">12月18日上午8时44分，南京地铁机场线（S1号线）禄口机场站一列车进站期间发生弓网打火故障，现场出现异响和烟雾。由于列车尚未停到位，车内乘客使用应急锤敲碎列车和站台玻璃门，工作人员随后引导乘客有序疏散，事件未造成人员受伤。8时58分恢复正常运营，故障具体原因仍在排查。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117255931318891964?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117255931318891964">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">西南交大学生与咖啡店争执后泼热咖啡致店员烫伤</h3>
+<p style="margin:5px 0 10px">12月17日中午，西南交通大学犀浦校区库迪咖啡门店一名顾客因预定订单“系统卡单”未出餐要求退单，其同伴表示不退单继续做并辱骂店员。视频显示，该女生与店员口角后将一杯热饮直接泼向店员面部后离开，校方门店负责人向记者确认事发经过。12月18日学校已就相关情况作出通报。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117286898104325528?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117286898104325528">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">53分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">四川一高校学生网购21套演出服使用后集体退货</h3>
+<p style="margin:5px 0 10px">四川一所高校的学生被曝网购21套演出服，比赛穿过后以“尺码没选对”等为由集体退货。该高校已发布相关通报。事件引发对网络购物退货规则与诚信问题的讨论。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2117200850212935454?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2117200850212935454">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<p class="muted" style="margin:26px 0 0;font-size:13px">内容由自动化程序整理，重要信息请以原始报道为准。知乎 App 链接无法打开时，请使用旁边的网页版链接。</p>
+</main>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+  const ids = new Set(panels.map(panel => panel.id));
+  function activate(id, updateHash = false) {
+    if (!ids.has(id)) id = tabs[0].dataset.tab;
+    tabs.forEach(tab => {
+      const active = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
+    if (updateHash) history.pushState(null, '', `#${id}`);
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activate(tab.dataset.tab, true));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 :
+        (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[next].focus();
+      activate(tabs[next].dataset.tab, true);
+    });
+  });
+  addEventListener('hashchange', () => activate(location.hash.slice(1)));
+  addEventListener('popstate', () => activate(location.hash.slice(1)));
+  activate(location.hash.slice(1));
+})();
+</script>
+</body></html>
