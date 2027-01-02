@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#e9edf3;color:#20242c;font:15px/1.7 Arial,'PingFang SC',sans-serif}
+a{color:#1459a6}
+.shell{width:min(920px,calc(100% - 20px));margin:18px auto;padding:28px;background:#f9fafc;border-radius:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin;position:sticky;top:0;
+  z-index:10;background:#f9fafc}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 15px;background:#dce5f0;color:#25405f;
+  font:700 14px/1.2 inherit;cursor:pointer}
+.tab:hover{background:#cbdced}
+.tab[aria-selected="true"]{background:#1769e0;color:#fff;box-shadow:0 4px 12px rgba(23,105,224,.25)}
+.tab:focus-visible{outline:3px solid #80b7ff;outline-offset:2px}
+.js .tab-panel{display:none}
+.js .tab-panel.active{display:block}
+.panel-title{margin:20px 0 2px;border-left:5px solid var(--accent);padding-left:10px;font-size:21px}
+.item{border-top:1px solid #d9dee7;padding:18px 0}
+.score{display:inline-block;background:#dce9f8;color:#123f72;border-radius:12px;padding:1px 9px;margin-right:8px}
+.muted{color:#5e6877}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.6}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+@media (max-width:600px){.shell{width:100%;margin:0;padding:20px 15px;border-radius:0}.tabs{margin:0 -15px;padding:4px 15px 12px}}
+@media (prefers-color-scheme:dark){
+  body{background:#10141b;color:#edf1f7}.shell,.tabs{background:#1b212b}.muted{color:#b9c2cf}
+  .item{border-color:#394453}a{color:#8fc5ff}.tab{background:#263b53;color:#d9ebff}
+  .tab[aria-selected="true"]{background:#287dcc;color:#fff}.score{background:#263b53;color:#d9ebff}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+<h1 style="margin:0 0 4px;font-size:28px;line-height:1.3">每日简报</h1>
+<div class="muted" style="margin-bottom:20px">2027-01-02 10:40 · 最近24小时</div>
+<div class="tabs" role="tablist" aria-label="简报分类">
+
+  <button class="tab" type="button" role="tab" id="tab-highlights"
+    aria-controls="highlights" aria-selected="true"
+    tabindex="0" data-tab="highlights">今日重点 <span aria-hidden="true">10</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-politics"
+    aria-controls="politics" aria-selected="false"
+    tabindex="-1" data-tab="politics">时政·国际 <span aria-hidden="true">3</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-tech"
+    aria-controls="tech" aria-selected="false"
+    tabindex="-1" data-tab="tech">科技·AI <span aria-hidden="true">11</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-business"
+    aria-controls="business" aria-selected="false"
+    tabindex="-1" data-tab="business">财经·商业 <span aria-hidden="true">12</span></button>
+
+  <button class="tab" type="button" role="tab" id="tab-society"
+    aria-controls="society" aria-selected="false"
+    tabindex="-1" data-tab="society">社会·民生 <span aria-hidden="true">7</span></button>
+
+</div>
+
+<section id="highlights" class="tab-panel active" role="tabpanel"
+  aria-labelledby="tab-highlights" style="--accent:#ca8a04">
+<h2 class="panel-title">今日重点</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国恢复对伊朗大规模打击，伊朗威胁对美以实施报复</h3>
+<p style="margin:5px 0 10px">多家媒体报道德黑兰、马什哈德等地传出爆炸，特朗普确认美国已恢复对伊朗打击，称发动导弹、空袭与无人机联合打击。美媒称伊朗最高领袖地堡遭袭，打击目标包含核设施；伊朗最高国家安全委员会称将展开毁灭性果断回击，并称美国和以色列的有形与无形资产均已成为目标。以媒报道称，以色列监测到伊朗向其境内发射导弹并正在拦截，以方试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊，以色列政府已进入“最高警戒状态”。市场方面，布伦特原油期货暗盘一度涨超5%。</p>
+<div class="links">
+<span class="muted">来源：Sky News、新华网 等6个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5" target="_blank" rel="noopener noreferrer">Sky News网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ215Qm1rUU9wUjJZLWV1ekxKV1BRTnJ1cFZaLUpub3poRnJxQURDQWtfV2xwRjJFbU15R2Q5NUNack5nNHBRWWlmSkE4WkQ5ZUxTR2RGV0EtV1JzZGZ2SFVjRHJtTVRWZmJIVFVQdkxxWEhpeUM4?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9oYUdKOUMyRHhKeUNaT1FqcTB6VWR2cmxfcjJqLW1nbF9uYlZJQlZ0dW91RjJ5Smk1Zm9JX05TQTY1RGNaMkpDLWVtU3luMFdSNTNKQmYzbEp2RUo2NHpmdG9HWWhmWXdtb0JTR1A0Nzd0WjdXdEE?oc=5" target="_blank" rel="noopener noreferrer">央广网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnN6Yi1rX3NQSUlINFdHV3N2WEU5bzZGR0Q2enNxU0hqUThoc3Awcm11UEFqX1FneGVnY3d3amloUzcwU1lCa3pILUdpR1VNemUzcUZTbGxJTWVmWEJfazJRUjNjNUJOQUhSN3FNb1VrY1QtS1VxdktobGFva1ZYVy1VU1dxYkpSRDZhVjFWRkhvVG1wdjNjWDV4dXM?oc=5" target="_blank" rel="noopener noreferrer">New York Post网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4QnoxQ3ZSSEJtR3BmaUpmR0ZsTWpSdEREcFpOaWNlM0VZZ0ppWGVXN21oMHVVTUpiaTRNNnMyRzc2UWdvTlBsNVFGODg?oc=5" target="_blank" rel="noopener noreferrer">凤凰网网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2122273599398614875?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122273599398614875">知乎 App</a>
+  
+
+  <a href="https://www.zhihu.com/question/2122599232750347990?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122599232750347990">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">英伟达市值较峰值蒸发约2.6万亿美元，滑落至全美第四</h3>
+<p style="margin:5px 0 10px">英伟达年初市值约4.5万亿美元，在AI投资热潮推动下于10月6日创下历史新高，市值一度达约5.8万亿美元。随后因芯片出口合规争议、监管调查消息及管理层人事变动等负面因素，股价在第四季度回落，不到三个月较峰值蒸发约2.6万亿美元。公司全年跌超27%，市值排名由全美第一滑落至第四。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122315293313853269?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122315293313853269">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">人工智能法（草案）公开征求意见，拟对高风险模型作处置</h3>
+<p style="margin:5px 0 10px">人工智能法（草案）公开征求意见，多位权威专家对其进行解读。外媒报道称，草案可能要求销毁存在风险的模型。该立法进程被视为中国AI治理框架的关键一步。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn、Gizmodo</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZc2VHeHBBMDlRSVZNYjJiSUJ0MURTank4djRSSmxKU1piMFRQa0NJcDRYSUdDc3RST2dnSW50UjVFSGhuVUdIMGVwNHZPY2JDdDZWZzBiM09vWi1YWWpoTw?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGtMMGRxNUpQZk5GdWs2dnJfZzFjT3IwUmQ2R0MxaTFHSzFYbmFESW5zWHlMVnF2TFpENXY1QlozbXB1Y2FRZTBIaWEwOTdyTDFLUlZNSFpQclBycXBHNE1Fb19MSkFHeDBUb0o3Wl82V2hXaGRuRm1FYXQxYnBkNzNUc3ozOUNKQXRKXy02UW1iN25uS0FqZzBFNmdZeGp5RTUw?oc=5" target="_blank" rel="noopener noreferrer">Gizmodo网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">习近平发表二〇二七年新年贺词</h3>
+<p style="margin:5px 0 10px">国家主席习近平发表二〇二七年新年贺词。相关讨论围绕贺词内容引发的感触及对二〇二七年的个人期待展开。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122045653853409331?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122045653853409331">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Anthropic就Claude误将用户数据发送第三方道歉</h3>
+<p style="margin:5px 0 10px">1月1日，Anthropic CTO Rahul Patil公开道歉，承认过去一周接连发生两起隐私事件。公司称从2024年6月至2026年12月，Claude将用户聊天标题、项目名称、页面URL等数据错误发送给第三方反欺诈公司Sift，涉及所有套餐包括Team和Enterprise企业版。部分移动端用户地理位置也可能被收集，此前Claude Desktop还被发现收集用户设备指纹。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122456834690832045?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122456834690832045">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">76分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">纽约州AI安全法正式生效，重大事故须72小时内报告</h3>
+<p style="margin:5px 0 10px">纽约州AI安全法正式生效，要求开发者公开模型安全架构并定期评估。OpenAI、Anthropic等企业须在72小时内报告重大事故。分析指出，算力供应商未被列入义务名单，该法与多州同步生效的新年度法规一道构成美国州层面的AI监管路径。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn、中金在线 等6个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WVy0zV0gzN3RhWFh5bXdILWFfYnZleEZNcUVVM0s5WkdZR0NEUXNWSWFoaU9QUV9wZDJPaEx5cDVMeXlzb2kyVDRHTm9mSEI0ZzhYRFBmNDVQdzJsLWh0Zg?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBQNHFhWTRSMFJsR1ZaakZxY3F5eTc5WlViY0FSd3hmb0hhM0xBeHdfVVIyM0l6ZlFib2h1RWFIUXdvZFZldDc5NktNejF1el9Xd2ZSalpXRkg0NTJLaG5uNkhMV1Z5RVR5b0E?oc=5" target="_blank" rel="noopener noreferrer">中金在线网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aY3cyYmo1eFloNXFXS3VtTU52X3c3S1gyUEJCWnpGb01RQ1NZOHI2bHJzTmR6V1I4SkZXTXV5MmNVQmNvLXFLT1BOc2Y4VEROckczd0QzMGFqbzlPZ3djWg?oc=5" target="_blank" rel="noopener noreferrer">同花顺财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEFGSWdhRlByUmM3WmFEbmY1bWQyNEdlQ2lxOXY3d1lfdFRaaElaRzE2VUpzUUFWaVNrVzRqeU53bjhoU0pZTVVSQWVsSDZtWUVaLXVPM2J3enRQMkVYVTRsWHZrc0xTUGViSFg5WThxZ2EtalF4VExqQXhuYzVTbElFWXVHcmtodExpLWlCbU1PTWszUkZVUDFKWUhBLUxpU0U4OU5VcTVTNWQ4aHJUNW9oQlVSTG1HUEl1b3I0M1BITkxXSzRVdHhB?oc=5" target="_blank" rel="noopener noreferrer">La Voce di New York网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5" target="_blank" rel="noopener noreferrer">FOX21 News Colorado网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPbWtKUkJuSkFCRDlsLVJBN25Sam1YN1RxLVFaY3pqOG5OTDNVSlNfVzBpV3ZFSkpQenNJVXBpai1xYmV1cHFrWFlVZEx4SEZHeDZhUmlPRDMtSEV3dXN3?oc=5" target="_blank" rel="noopener noreferrer">WJBD Online网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">75分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美媒称美军正为可能再次袭击古巴做准备</h3>
+<p style="margin:5px 0 10px">美媒报道称，美军正在为可能再次对古巴实施打击做准备。相关报道同时梳理，特朗普2026年已在8个国家下令实施打击，超过奥巴马任内峰值的7个，并涉及伊朗、古巴等地。</p>
+<div class="links">
+<span class="muted">来源：新华网、NBC News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBueGJ4c2oyQ0ZDeFVGOG5VVVo5b0dGREFOWUlZZkpUT2JmdnRrRDkzYTZ4cEpOUUxEcjBmOWFQX054RTRJV2FKOFM1bllZZWtFTHNpRkRzSkhEMGN4QlFnTG5acWVXd09YdDRxRmNjUW93VjhTWUN5Q3hyc3ZreVE?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5" target="_blank" rel="noopener noreferrer">NBC News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国禁止销售中国汽车，中国机电商会称必要时采取法律途径</h3>
+<p style="margin:5px 0 10px">针对美国禁止销售中国汽车，中国机电产品进出口商会表示，必要时将通过法律途径等方式维护车企合法权益。报道提及中方对美方举措作出强硬表态，相关摩擦被视为中美贸易冲突风险上升的信号之一。</p>
+<div class="links">
+<span class="muted">来源：联合早报</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBtS1NNVWlVTnYyWFBaekhPTjhtaGsxbVJPTVpkeWJMa21vd1FaNWdVa3pENmRkU1VpaU9qUFN0c2t5NVQ5STd6UVA5QlJlcXZLMzhpR2RXZzB5SHRVWHhKUUJ4bG5sSVJOZ0N3?oc=5" target="_blank" rel="noopener noreferrer">联合早报网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">比亚迪2026年销量超460万辆，海外销量首破180万辆</h3>
+<p style="margin:5px 0 10px">比亚迪集团品牌及公关处总经理李云飞1月1日宣布，比亚迪2026年销售4605774辆，其中乘用车4531885辆。乘用车及皮卡海外销售1852552辆，同比增长76.5%，海外年销量首次突破180万辆；2026年12月单月销售483860辆。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122410158831825050?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122410158831825050">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">报告显示本科高薪专业转向芯片、集成电路与智能制造</h3>
+<p style="margin:5px 0 10px">高等教育管理数据研究机构麦可思1月1日发布《中国-世界高等教育趋势报告（2027）》，指出受人才供需结构变化影响，芯片、集成电路等“硬科技”领域相关专业薪资持续走高。其《2026年中国本科生就业报告》显示，2025届本科毕业生中微电子科学与工程以7814元平均月收入首次位居薪资榜首，电子科学与技术、自动化分列二三位。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122382423480722915?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122382423480722915">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="politics" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-politics" style="--accent:#c2410c">
+<h2 class="panel-title">时政·国际</h2>
+
+
+<article class="item">
+<div><span class="score">95分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国恢复对伊朗大规模打击，伊朗威胁对美以实施报复</h3>
+<p style="margin:5px 0 10px">多家媒体报道德黑兰、马什哈德等地传出爆炸，特朗普确认美国已恢复对伊朗打击，称发动导弹、空袭与无人机联合打击。美媒称伊朗最高领袖地堡遭袭，打击目标包含核设施；伊朗最高国家安全委员会称将展开毁灭性果断回击，并称美国和以色列的有形与无形资产均已成为目标。以媒报道称，以色列监测到伊朗向其境内发射导弹并正在拦截，以方试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊，以色列政府已进入“最高警戒状态”。市场方面，布伦特原油期货暗盘一度涨超5%。</p>
+<div class="links">
+<span class="muted">来源：Sky News、新华网 等6个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5" target="_blank" rel="noopener noreferrer">Sky News网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ215Qm1rUU9wUjJZLWV1ekxKV1BRTnJ1cFZaLUpub3poRnJxQURDQWtfV2xwRjJFbU15R2Q5NUNack5nNHBRWWlmSkE4WkQ5ZUxTR2RGV0EtV1JzZGZ2SFVjRHJtTVRWZmJIVFVQdkxxWEhpeUM4?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9oYUdKOUMyRHhKeUNaT1FqcTB6VWR2cmxfcjJqLW1nbF9uYlZJQlZ0dW91RjJ5Smk1Zm9JX05TQTY1RGNaMkpDLWVtU3luMFdSNTNKQmYzbEp2RUo2NHpmdG9HWWhmWXdtb0JTR1A0Nzd0WjdXdEE?oc=5" target="_blank" rel="noopener noreferrer">央广网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnN6Yi1rX3NQSUlINFdHV3N2WEU5bzZGR0Q2enNxU0hqUThoc3Awcm11UEFqX1FneGVnY3d3amloUzcwU1lCa3pILUdpR1VNemUzcUZTbGxJTWVmWEJfazJRUjNjNUJOQUhSN3FNb1VrY1QtS1VxdktobGFva1ZYVy1VU1dxYkpSRDZhVjFWRkhvVG1wdjNjWDV4dXM?oc=5" target="_blank" rel="noopener noreferrer">New York Post网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4QnoxQ3ZSSEJtR3BmaUpmR0ZsTWpSdEREcFpOaWNlM0VZZ0ppWGVXN21oMHVVTUpiaTRNNnMyRzc2UWdvTlBsNVFGODg?oc=5" target="_blank" rel="noopener noreferrer">凤凰网网页版</a>
+  
+  
+
+  <a href="https://www.zhihu.com/question/2122273599398614875?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122273599398614875">知乎 App</a>
+  
+
+  <a href="https://www.zhihu.com/question/2122599232750347990?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122599232750347990">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">75分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美媒称美军正为可能再次袭击古巴做准备</h3>
+<p style="margin:5px 0 10px">美媒报道称，美军正在为可能再次对古巴实施打击做准备。相关报道同时梳理，特朗普2026年已在8个国家下令实施打击，超过奥巴马任内峰值的7个，并涉及伊朗、古巴等地。</p>
+<div class="links">
+<span class="muted">来源：新华网、NBC News</span>
+
+  <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBueGJ4c2oyQ0ZDeFVGOG5VVVo5b0dGREFOWUlZZkpUT2JmdnRrRDkzYTZ4cEpOUUxEcjBmOWFQX054RTRJV2FKOFM1bllZZWtFTHNpRkRzSkhEMGN4QlFnTG5acWVXd09YdDRxRmNjUW93VjhTWUN5Q3hyc3ZreVE?oc=5" target="_blank" rel="noopener noreferrer">新华网网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5" target="_blank" rel="noopener noreferrer">NBC News网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">80分</span><span class="muted">时政·国际</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">习近平发表二〇二七年新年贺词</h3>
+<p style="margin:5px 0 10px">国家主席习近平发表二〇二七年新年贺词。相关讨论围绕贺词内容引发的感触及对二〇二七年的个人期待展开。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122045653853409331?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122045653853409331">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="tech" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-tech" style="--accent:#2563eb">
+<h2 class="panel-title">科技·AI</h2>
+
+
+<article class="item">
+<div><span class="score">82分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">人工智能法（草案）公开征求意见，拟对高风险模型作处置</h3>
+<p style="margin:5px 0 10px">人工智能法（草案）公开征求意见，多位权威专家对其进行解读。外媒报道称，草案可能要求销毁存在风险的模型。该立法进程被视为中国AI治理框架的关键一步。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn、Gizmodo</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZc2VHeHBBMDlRSVZNYjJiSUJ0MURTank4djRSSmxKU1piMFRQa0NJcDRYSUdDc3RST2dnSW50UjVFSGhuVUdIMGVwNHZPY2JDdDZWZzBiM09vWi1YWWpoTw?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGtMMGRxNUpQZk5GdWs2dnJfZzFjT3IwUmQ2R0MxaTFHSzFYbmFESW5zWHlMVnF2TFpENXY1QlozbXB1Y2FRZTBIaWEwOTdyTDFLUlZNSFpQclBycXBHNE1Fb19MSkFHeDBUb0o3Wl82V2hXaGRuRm1FYXQxYnBkNzNUc3ozOUNKQXRKXy02UW1iN25uS0FqZzBFNmdZeGp5RTUw?oc=5" target="_blank" rel="noopener noreferrer">Gizmodo网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">76分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">纽约州AI安全法正式生效，重大事故须72小时内报告</h3>
+<p style="margin:5px 0 10px">纽约州AI安全法正式生效，要求开发者公开模型安全架构并定期评估。OpenAI、Anthropic等企业须在72小时内报告重大事故。分析指出，算力供应商未被列入义务名单，该法与多州同步生效的新年度法规一道构成美国州层面的AI监管路径。</p>
+<div class="links">
+<span class="muted">来源：ThePaper.cn、中金在线 等6个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WVy0zV0gzN3RhWFh5bXdILWFfYnZleEZNcUVVM0s5WkdZR0NEUXNWSWFoaU9QUV9wZDJPaEx5cDVMeXlzb2kyVDRHTm9mSEI0ZzhYRFBmNDVQdzJsLWh0Zg?oc=5" target="_blank" rel="noopener noreferrer">ThePaper.cn网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBQNHFhWTRSMFJsR1ZaakZxY3F5eTc5WlViY0FSd3hmb0hhM0xBeHdfVVIyM0l6ZlFib2h1RWFIUXdvZFZldDc5NktNejF1el9Xd2ZSalpXRkg0NTJLaG5uNkhMV1Z5RVR5b0E?oc=5" target="_blank" rel="noopener noreferrer">中金在线网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aY3cyYmo1eFloNXFXS3VtTU52X3c3S1gyUEJCWnpGb01RQ1NZOHI2bHJzTmR6V1I4SkZXTXV5MmNVQmNvLXFLT1BOc2Y4VEROckczd0QzMGFqbzlPZ3djWg?oc=5" target="_blank" rel="noopener noreferrer">同花顺财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEFGSWdhRlByUmM3WmFEbmY1bWQyNEdlQ2lxOXY3d1lfdFRaaElaRzE2VUpzUUFWaVNrVzRqeU53bjhoU0pZTVVSQWVsSDZtWUVaLXVPM2J3enRQMkVYVTRsWHZrc0xTUGViSFg5WThxZ2EtalF4VExqQXhuYzVTbElFWXVHcmtodExpLWlCbU1PTWszUkZVUDFKWUhBLUxpU0U4OU5VcTVTNWQ4aHJUNW9oQlVSTG1HUEl1b3I0M1BITkxXSzRVdHhB?oc=5" target="_blank" rel="noopener noreferrer">La Voce di New York网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5" target="_blank" rel="noopener noreferrer">FOX21 News Colorado网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPbWtKUkJuSkFCRDlsLVJBN25Sam1YN1RxLVFaY3pqOG5OTDNVSlNfVzBpV3ZFSkpQenNJVXBpai1xYmV1cHFrWFlVZEx4SEZHeDZhUmlPRDMtSEV3dXN3?oc=5" target="_blank" rel="noopener noreferrer">WJBD Online网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">72分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美候任众议长呼吁暂停先进AI模型开发，五大科技巨头将出席众议院听证会</h3>
+<p style="margin:5px 0 10px">美国候任众议院议长杰弗里斯呼吁暂停先进AI模型开发，五家科技巨头预计将于下月同时出席众议院听证会，此类同台出席较为罕见。另有五位民主党州长在专栏文章中呼吁对AI发展设置检查机制。评论指出，2027年美国联邦层面的AI政策可能沿两条不同路线推进。</p>
+<div class="links">
+<span class="muted">来源：东方财富、凤凰网科技 等4个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYQ3dycEZwbmRHT3VydkVSLXZDaGdLaHVhWXZVZXhpZW1jRXcwd2VtNHl5dHozWkRCcEV5WldBbThBaUtRcThBVWZ1akQ1aldjUmRhb3lScU5CMFlxRzdoekJqYw?oc=5" target="_blank" rel="noopener noreferrer">东方财富网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE91a2VCOWdtQjJDR0hsbVVaaEJ3Vnp5UjQ1NWFiV0gxcmRkQl9Zc05KaUoyaHoyRER4YXVkeTJRcDVSdVNMNmM1WVdiWXM?oc=5" target="_blank" rel="noopener noreferrer">凤凰网科技网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVlCRFJXdHdTWjY2bnJ0b1FDMC01QVZaendjaFFCTm4xdjUwaGhlb1JEN2hfR25GUlByajdvQk9GbE1zY2ZBQzVtanI2allMSFdfV2lsY3ZEWF8wSThFSEVGa3JMc2w4ejRSbHZvYmo5N0FGYVI0QnZyaTFxUEJkbFlxSktvaU5FN0hmSmtrLXMtQdIBlwFBVV95cUxPM0dNRXJ4OG01dEVaQ0NGZ3p4U0pRZklpdnV3R0tuNWQ5SF9HNEpwT1pQdmlzSTNuZWk1bVdEeEdPOE5ERUVCY0F1Y21xTFgtMUlncGJjSHBTZXlvaFhBS2RNWUNHYlQxZ2N0ZmltVUtNb0NZN2NHaDd6VVlIcWlvcGcyamhrNmxFcnhpY1hDVE1wRjkzMFY0?oc=5" target="_blank" rel="noopener noreferrer">The Hill网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFVTVXk1VmVhTGNxU2JFZjBHNUF2Ung0Y0xQY01YMnNUT0hOSlFfcGpNa213VGZ6UThyWThocWpRR0V1SHdHOVBIU0hNSHlwQmJTcjdfYjNUZTBNMnFFTE40OEstbFRZTWJNUElpeVdDcWt3VVNHWUtTcm1haUtURjhqRnhQQ255S09iX3FZUWk0UWvSAVZBVV95cUxPZWJMTlB4bUlYcmQxdDNYeU5WZ0p5Mm9Bc2g2NHYwZUtvR25sU011ZVltMEJnZHRVOEpES1gtQXJpMjBoMEJqaF83UThRYUlwbTNnMk9jQQ?oc=5" target="_blank" rel="noopener noreferrer">Law360网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">65分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">报道称AI芯片短缺将持续至2027年，HBM市场规模或达2000亿美元</h3>
+<p style="margin:5px 0 10px">多篇分析报道称，AI芯片供应紧张状况将延续至2027年，高带宽存储器（HBM）市场规模有望达到2000亿美元。算力供给的结构性瓶颈成为讨论焦点。</p>
+<div class="links">
+<span class="muted">来源：shattered.io</span>
+
+  <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElCREdrNXZ4ejVhMW1tbWxTZXBVTkk2OTJUcjc1Mko3eG9IeDhkcjA4UFJNWjhUbnRKR25kMGxaTjRMVHJ3NFY0VDZXeFBpTFY5N0tnTFhqU2VFQ25yU0pIdWZ1bHYyWW9EcF92MmpielItN2syY0hocFRJeTNMemt2Q0pFakZuakxuQ0VQbC1pZw?oc=5" target="_blank" rel="noopener noreferrer">shattered.io网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">48分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">主持人、演员、观众全为AI的跨年晚会出现，多官宣打造“AI晚会”</h3>
+<p style="margin:5px 0 10px">安徽卫视转播AI跨年晚会登上热搜，节目主持人、演员与观众均由AI生成或呈现，引发广泛讨论。多地随后官宣打造“AI晚会”，业内对其艺术质量与版权问题仍存争议。</p>
+<div class="links">
+<span class="muted">来源：新浪财经、新京报 等3个来源</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQm9Nc21jNHhCMTlKU2pPQUpMa0ZTLUxzUVF4VkNBU01pamQ0MzZyUUZLcTlrSkI5eGowcWNaTG1DT3VfUHRvVjRuR3g5VVNrTVdGVVZKX1pjc0xZZFdlWXFDM1FuT203MFRPWWtwcE5ta0pqNi1jQ2lYd28zLW4zNlBDOVNaNzBtVlhF?oc=5" target="_blank" rel="noopener noreferrer">新浪财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMlUxbGJoNjFxNnlfVXdpbFBhWWloNXFjRWRNd280enBmU2tmWHFnVzVoVURFellITHpyX1hsOHBzdDVmSURISXJ2YkVVZTV6eGFGOGQ0SXRTVmNzbzB4M0hsM0U?oc=5" target="_blank" rel="noopener noreferrer">新京报网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSnlqMEZKbzRQTXl2NkZJbENYdTNqcl9tbjRWVnFMT0tvNTdfb2FRRk5ScGlRYzNhUy0tMC13aDFDa1dPdTdQWnJBV2hkT054OW1XYzBRMnBFZG9vcllpS2tScTJyLWZzRFVz?oc=5" target="_blank" rel="noopener noreferrer">联合早报网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">44分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">微软高管承认Excel AI上线初期“不太行”</h3>
+<p style="margin:5px 0 10px">微软高管公开承认，Excel中的AI功能在上线初期表现不佳。该表态被视为科技巨头对办公场景AI落地难度的正面回应。</p>
+<div class="links">
+<span class="muted">来源：新浪网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5TZWRMNWpjWjEwUVB1RUNyajlRRG1aem5iV21pRnZxTl9LSFN5QUJMUFFIbjRoZlVmOVZXVHlWODAzUGRBOFQ4MThGNFRGWUVTRGZfRUF6NkZCUVhNWVBNOUNhcFNTOUpTMHZ0cERQSE5XUUV5U0xDRjRwT1R0UQ?oc=5" target="_blank" rel="noopener noreferrer">新浪网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">42分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">韦东奕团队提前发布422页论文，AI改变数学发表节奏</h3>
+<p style="margin:5px 0 10px">报道称，因AI抢先公开相近研究，韦东奕团队提前发布422页论文。该事件被认为反映了AI对数学研究发表节奏与优先权规则的影响。</p>
+<div class="links">
+<span class="muted">来源：虎嗅网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UTENKMmtNZDBBaXZyMGVySG14dUhET2xlMTYxTm1SaFQ1Qk9RZlkwZFZNa1QtVjNodjBjQXpNcnVjY3VNbmkxR21PU2htNm1pRGFSbw?oc=5" target="_blank" rel="noopener noreferrer">虎嗅网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">38分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">文学杂志移除被标记使用AI的作品引发批评</h3>
+<p style="margin:5px 0 10px">罗克珊·盖伊主编的文学杂志删除了多篇被判定使用AI的作品。批评者认为相关判定缺乏充分依据，杂志方处理方式受到质疑。</p>
+<div class="links">
+<span class="muted">来源：The New York Times</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjRBak1DWEc0UVVKdkFzSXVNdlZpM3VTSWdEZHF3ZFN3TWxOdWhYZjVpeEVZaFdUbHA4V0xsd3hSMDdRUXV1Yld1NlV4dEt0Rno4Q2pLcndyODUxb1NOaEpiV3ZKQm1HaTZ1LWFBdzVVRU14MXlNRXhTZVZ3MHREOWY2MHV0Tzl4bmc?oc=5" target="_blank" rel="noopener noreferrer">The New York Times网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">78分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">Anthropic就Claude误将用户数据发送第三方道歉</h3>
+<p style="margin:5px 0 10px">1月1日，Anthropic CTO Rahul Patil公开道歉，承认过去一周接连发生两起隐私事件。公司称从2024年6月至2026年12月，Claude将用户聊天标题、项目名称、页面URL等数据错误发送给第三方反欺诈公司Sift，涉及所有套餐包括Team和Enterprise企业版。部分移动端用户地理位置也可能被收集，此前Claude Desktop还被发现收集用户设备指纹。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122456834690832045?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122456834690832045">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">72分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">OpenAI确认Codex漏洞：关闭分析功能仍上传本地代码</h3>
+<p style="margin:5px 0 10px">OpenAI表示，6月的一个漏洞导致Codex应用即使关闭分析功能，仍会将本地代码更改发送至其服务器。相关功能已被禁用，OpenAI同时强调若用户关闭训练功能，其数据不会被用于训练模型。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122214576288699715?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122214576288699715">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">60分</span><span class="muted">科技·AI</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">智元发布超拟人机器人NORA，全身自由度突破100</h3>
+<p style="margin:5px 0 10px">12月29日下午，智元发布超拟人高阶智能机器人NORA（诺拉），定位“全球首个具身偶像”。NORA身高174厘米、体重49公斤，在配备21自由度灵巧手配置下全身拥有103个自由度，为行业首个突破100的超拟人机器人；其配备29个头部自由度和40余组面部肌群，可呈现30余种微表情，表情响应时间小于200毫秒。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2121268018382628385?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2121268018382628385">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="business" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-business" style="--accent:#047857">
+<h2 class="panel-title">财经·商业</h2>
+
+
+<article class="item">
+<div><span class="score">74分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国禁止销售中国汽车，中国机电商会称必要时采取法律途径</h3>
+<p style="margin:5px 0 10px">针对美国禁止销售中国汽车，中国机电产品进出口商会表示，必要时将通过法律途径等方式维护车企合法权益。报道提及中方对美方举措作出强硬表态，相关摩擦被视为中美贸易冲突风险上升的信号之一。</p>
+<div class="links">
+<span class="muted">来源：联合早报</span>
+
+  <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBtS1NNVWlVTnYyWFBaekhPTjhtaGsxbVJPTVpkeWJMa21vd1FaNWdVa3pENmRkU1VpaU9qUFN0c2t5NVQ5STd6UVA5QlJlcXZLMzhpR2RXZzB5SHRVWHhKUUJ4bG5sSVJOZ0N3?oc=5" target="_blank" rel="noopener noreferrer">联合早报网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">美国AI基建扩张成本向家庭转嫁：存储涨价、电费上调与社区抵制</h3>
+<p style="margin:5px 0 10px">报道指出，美国AI基础设施扩张带来的成本正逐步转嫁给家庭，表现为存储产品涨价、电费上调以及地方社区抵制同步显现。AI算力投资的外部性由此成为争议焦点。</p>
+<div class="links">
+<span class="muted">来源：虎嗅网</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTSWdRNGtkOS1XZXA2dEZ6YTB2aXJETF81ejJyd2diczQ4T3VDSFZxbDVabnFxX0tZYnBJcmhaVFB6ZzFuQkRuSWZYdUVONjJ0YTdjcQ?oc=5" target="_blank" rel="noopener noreferrer">虎嗅网网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">55分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">2026年中国电影票房超341亿元，2027元旦档破2亿</h3>
+<p style="margin:5px 0 10px">新华鲜报数据显示，2026年中国电影市场票房超过341亿元，短剧市场规模破千亿。2027年元旦档票房突破2亿元，近20部影片集中上映。</p>
+<div class="links">
+<span class="muted">来源：新华网广东、中青在线</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEpYU2hDdFNYRFlHY1cyclZiZ25fS1NhRTZBRDJfUVZYVVItV0xvTTJIUndMaTFRYmVmenhVcU9oTi1RTVgtdjBHLVVXZ1F1UW1JV3ZjQzE0N0JQb3gzUXJkNThTSlZHdFJTUDRMT2VKbWo4eWw1Z1gyYXBfZVUwdGFR?oc=5" target="_blank" rel="noopener noreferrer">新华网广东网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRy1ZMzhqOThPa19ZMlNRVzNqLW92ZVM5MVk2RUc1clpkR1VMRDBsMnM3Vkg1bkR3ck1ReGhCS3g2QmF0TkxfdUM3V1hIQUFxWF81YlNha3hoTlNGUGxuV0FVWDNKOU8wdm9FOHVNUUp6bGhiM1Jtak5qbVo?oc=5" target="_blank" rel="noopener noreferrer">中青在线网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">52分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">机构警示2027年AI支出与芯片融资风险</h3>
+<p style="margin:5px 0 10px">阿波罗首席经济师警告称，三大阻力可能压制2027年AI支出增速。另有市场人士预计，2027年AI芯片融资将暴增135%，并伴随美联储加息三次的预期。相关判断指向AI资本开支高增长背后的融资与利率风险。</p>
+<div class="links">
+<span class="muted">来源：证券之星</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWTRmbE92Y0R4cHdMZEhBaHlmdXRpc0JoM0o3ZkllcVZjUUVkSjVzcTBjU0NmSXYyWU5SZmc2RUdRVkotREs3WkdRZlAtRjQ1Qmx4TTR4QjlORmJIbnd5dQ?oc=5" target="_blank" rel="noopener noreferrer">证券之星网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQmxTQmd4a2RnWmdIMkxsbWFFajBEWmkwa2NydGVVRllfT2N3LVZBTHpOS3BBYWlncXNNNElENk9pbFRXNGNxTnFEeVVtMFVNdTBEeTd0cm13dDNKVFlTQWl3?oc=5" target="_blank" rel="noopener noreferrer">证券之星网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">46分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">幻方招聘刷屏：百亿量化私募2026年净增近650人</h3>
+<p style="margin:5px 0 10px">幻方招聘信息刷屏，报道称该百亿量化私募2026年净增近650人。其招聘强调极致人才密度、AI杠杆与研究“品味”，反映量化私募“抢人”策略的变化。</p>
+<div class="links">
+<span class="muted">来源：21财经</span>
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDVnMl9kNFNGSVhkVF9lc1hwRFVENGt6LWV6akJmWDVsX2V5R2pwQU5fVWV0ZnE4SWoyaDBYZlU0WVNTbjU0RnVueWtOM0pLU2x3OXBHNmlxV0U1WWJ0S2RDcEpKTWIzSU5RRXpJRVppUWh3azM0RWoyNHZzQmJLeGNXSG5mZ20xakRUNg?oc=5" target="_blank" rel="noopener noreferrer">21财经网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">46分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">AI越强律师越忙：美国私营律所就业人数创近40年新高</h3>
+<p style="margin:5px 0 10px">报道称，美国私营律所就业人数创下近40年新高，此前担心被AI取代的律师业务反而明显增多。AI被视为提升效率的同时也扩大了法律服务的需求与合规工作量。</p>
+<div class="links">
+<span class="muted">来源：凤凰网科技</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zSjduYXpvcnk1bm52WTJOODY5QTdQSGFUNFVmX2RidUFUWkdUd1NWX20zSDNGNnVLZnNhUURVRV9xVXhIc3B3TUozb2E?oc=5" target="_blank" rel="noopener noreferrer">凤凰网科技网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Nd3c5dlB4YWlybS1Ebkl3eTRiZFJTOVJMelZjanJHRlRwR2VMTk9zcHAtRWJvVG5Ua0U3ZzVBOUE3YkVGZ0F6cFNUcnU?oc=5" target="_blank" rel="noopener noreferrer">凤凰网科技网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">42分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">央企稳市与AI安全事件共振，计算机板块领涨</h3>
+<p style="margin:5px 0 10px">报道称，央企稳市举措与AI安全相关事件形成共振，计算机板块领涨市场。诚通国新增持科技央企，但再贷款配资被认为是产业跟进的约束。</p>
+<div class="links">
+<span class="muted">来源：同花顺财经</span>
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Zk0zX3dELV9qNzlIVXloREp4YTlCQnJjY2V1bEVtQUdLZWk5elBJOTdwa1NfMWhFd2dMRWtnMWZRQkppTVFnaFdGejNjRTJxanE2aXctVUZFU3ZvWnU2dQ?oc=5" target="_blank" rel="noopener noreferrer">同花顺财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vODNlU253WjluUmFRNVgwa09mOGJocXE0SUNsdVloTzdMMllFTWZsd0dDUklyeUFwTlo4MUtYQ2ZtdzRSN0FLMjdaT1BXdXlBMWpKaFJlWFhLVllXQUdQOA?oc=5" target="_blank" rel="noopener noreferrer">同花顺财经网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">86分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">英伟达市值较峰值蒸发约2.6万亿美元，滑落至全美第四</h3>
+<p style="margin:5px 0 10px">英伟达年初市值约4.5万亿美元，在AI投资热潮推动下于10月6日创下历史新高，市值一度达约5.8万亿美元。随后因芯片出口合规争议、监管调查消息及管理层人事变动等负面因素，股价在第四季度回落，不到三个月较峰值蒸发约2.6万亿美元。公司全年跌超27%，市值排名由全美第一滑落至第四。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122315293313853269?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122315293313853269">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">70分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">比亚迪2026年销量超460万辆，海外销量首破180万辆</h3>
+<p style="margin:5px 0 10px">比亚迪集团品牌及公关处总经理李云飞1月1日宣布，比亚迪2026年销售4605774辆，其中乘用车4531885辆。乘用车及皮卡海外销售1852552辆，同比增长76.5%，海外年销量首次突破180万辆；2026年12月单月销售483860辆。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122410158831825050?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122410158831825050">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">68分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">手机国补退出后多家厂商春节前降价，部分机型降幅达千元</h3>
+<p style="margin:5px 0 10px">全国统一的手机购新补贴退出后，多家手机厂商赶在春节前推出优惠。华为限时优惠从12月31日持续至2月28日，Mate 90与Mate 90 Pro各降500元，Mate 90 Pro Max降800元，Pro Max典藏版降1000元。小米17 Ultra起售价下调1000元至6999元，OPPO也确认自1月1日起对Find X10和Reno17等机型调价。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122291834911208614?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122291834911208614">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">63分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">开云集团2025年销毁或回收15.7万件未售奢侈品</h3>
+<p style="margin:5px 0 10px">据路透社2026年12月31日消息，Gucci母公司开云集团首次公开披露未售库存浪费规模，2025年丢弃超过15万个手提包、鞋子等奢侈品，零售价值估计高达数千万美元。根据欧盟新规要求提交的报告，该集团将157000件产品送去回收，其中包括53600个手提包、钱包等皮革制品和67500双鞋。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122286488406717318?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122286488406717318">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">55分</span><span class="muted">财经·商业</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">无忧传媒完成数亿元Pre-IPO轮融资，计划递表港交所</h3>
+<p style="margin:5px 0 10px">业内消息称，无忧传媒近日完成数亿元Pre-IPO轮融资，公司计划向港交所递表，工商变更新增三家国资机构。该公司旗下拥有毛毛姐、广东夫妇、刘畊宏等知名网红，其创始人雷彬艺为湖南80后。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2121182822790719167?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2121182822790719167">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<section id="society" class="tab-panel" role="tabpanel"
+  aria-labelledby="tab-society" style="--accent:#7c3aed">
+<h2 class="panel-title">社会·民生</h2>
+
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">JetBlue客机前起落架未放下，佛罗里达降落时机身擦地</h3>
+<p style="margin:5px 0 10px">JetBlue一架客机在佛罗里达州劳德代尔堡降落时前起落架未放下，机头擦地，乘客被紧急疏散，数名乘客受伤。机场一度关闭的跑道随后部分恢复运行，多家美媒均报道此次事故。</p>
+<div class="links">
+<span class="muted">来源：The New York Times</span>
+
+  <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5" target="_blank" rel="noopener noreferrer">The New York Times网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">40分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">导师以“AI感过重”取消预答辩引发争议</h3>
+<p style="margin:5px 0 10px">一名导师以论文“AI感过重”为由取消学生预答辩，事件引发争议。争议焦点在于如何界定AI辅助写作与学术不端，以及导师裁量权的边界。</p>
+<div class="links">
+<span class="muted">来源：新浪新闻</span>
+
+  <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBEZmRiRWExLTdobXlFQ3d0TG43X3hpQV9FeFBwMGdOZlVNT2JjRmdONThRVUtBb0hMdEpXalNzenQxQjhDMTVDWXZRWXVUNWlYcFdfcW0wY2FqVUFDVktIUHRieVFad2hXZDdGcFctV2JDMnRFaU12Xw?oc=5" target="_blank" rel="noopener noreferrer">新浪新闻网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">36分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">跨年人潮转化为消费增量，多地商圈与景区迎客流高峰</h3>
+<p style="margin:5px 0 10px">报道关注跨年人潮如何转化为消费增量，南京新街口、百家湖商圈跨年夜出现大量人流并加强安保。元旦假期首日深圳各大景区人气旺，以“科技+非遗”为主题的迎新活动带动文旅市场。</p>
+<div class="links">
+<span class="muted">来源：人民网财经、21财经</span>
+
+  <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE90UFVhOE85dGdQREpIRU9WOERmZ2txUF9KRWRQYWFWNlQycExLZlBaWEp5c2d3SmN4VGxMWWJKUFFYRXQzeXZ0Mzh5MHFtdENuX002U1dnVmRsQ3ZuYVpJenBqZGJ2YzFtSmpIMW1R?oc=5" target="_blank" rel="noopener noreferrer">人民网财经网页版</a>
+  
+  
+
+  <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVNTT3NEVnZ1SlpRVUkybFhkNmpUbEhsVnFUSHFvRXRBZkU5Rnc5NzRBUWV6M3hVUkYycHh0S3BrRG5OTk8xT0dyU09hVmI2LW9idXRBZHVIUmJ5R3VvVjhpcThQWG04SG5jd1BiV3lmNzhiVDFNSG0xMEdaTzdPWExmTnFEdmVaOFdZLQ?oc=5" target="_blank" rel="noopener noreferrer">21财经网页版</a>
+  
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">62分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">报告显示本科高薪专业转向芯片、集成电路与智能制造</h3>
+<p style="margin:5px 0 10px">高等教育管理数据研究机构麦可思1月1日发布《中国-世界高等教育趋势报告（2027）》，指出受人才供需结构变化影响，芯片、集成电路等“硬科技”领域相关专业薪资持续走高。其《2026年中国本科生就业报告》显示，2025届本科毕业生中微电子科学与工程以7814元平均月收入首次位居薪资榜首，电子科学与技术、自动化分列二三位。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2122382423480722915?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2122382423480722915">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">58分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">年轻人“降薪入职大厂幼年体”，求职转向高成长潜力公司</h3>
+<p style="margin:5px 0 10px">报道显示，不少年轻人主动降薪加入规模百人以内、被认为具备成长潜力的“大厂幼年体”公司。受访者称这类公司主要看所处行业是否处于增长期、创始人背景及是否有知名投资机构背书，尚无统一定义。相关讨论关注如何识别下一家高成长企业。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2116194532253623619?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2116194532253623619">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">50分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">胖东来进价381元羽绒服仅售399元，薄利定价引发讨论</h3>
+<p style="margin:5px 0 10px">有消息称胖东来一件进价381元的羽绒服仅售399元。相关讨论关注这种薄利定价模式是否值得其他零售品牌参考。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2120554339207073927?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2120554339207073927">知乎 App</a>
+  
+
+</div>
+</article>
+
+<article class="item">
+<div><span class="score">45分</span><span class="muted">社会·民生</span></div>
+<h3 style="margin:7px 0 5px;font-size:17px;line-height:1.45">羽绒成本走高，市场为何没有“鸡绒服”</h3>
+<p style="margin:5px 0 10px">近年羽绒涨价主要由鹅绒、鸭绒成本上升推动，有人疑问为何市场只有鸭绒、鹅绒而没有“鸡绒服”。现行国标将“羽绒羽毛”界定为生长在水禽身体表面的羽绒、羽毛及其相关成分，常见为鹅绒、鹅毛、鸭绒、鸭毛。</p>
+<div class="links">
+<span class="muted">来源：知乎</span>
+
+  <a href="https://www.zhihu.com/question/2118745710321522460?utm_medium=openapi_platform&amp;utm_source=b38f6831b176" target="_blank" rel="noopener noreferrer">知乎网页版</a>
+  
+  
+  <a href="zhihu://questions/2118745710321522460">知乎 App</a>
+  
+
+</div>
+</article>
+
+
+</section>
+
+<p class="muted" style="margin:26px 0 0;font-size:13px">内容由自动化程序整理，重要信息请以原始报道为准。知乎 App 链接无法打开时，请使用旁边的网页版链接。</p>
+</main>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+  const ids = new Set(panels.map(panel => panel.id));
+  function activate(id, updateHash = false) {
+    if (!ids.has(id)) id = tabs[0].dataset.tab;
+    tabs.forEach(tab => {
+      const active = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
+    if (updateHash) history.pushState(null, '', `#${id}`);
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activate(tab.dataset.tab, true));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 :
+        (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[next].focus();
+      activate(tabs[next].dataset.tab, true);
+    });
+  });
+  addEventListener('hashchange', () => activate(location.hash.slice(1)));
+  addEventListener('popstate', () => activate(location.hash.slice(1)));
+  activate(location.hash.slice(1));
+})();
+</script>
+</body></html>
